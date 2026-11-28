@@ -362,7 +362,7 @@ async function copyText(t){let ok=false;try{await navigator.clipboard.writeText(
 async function submitIssue(title,meta,body,el){const full='<!-- asp '+JSON.stringify(meta)+' -->\n'+body;
   let url='https://github.com/'+REPO+'/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(full);
   if(url.length>7800){await copyText(full);url='https://github.com/'+REPO+'/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent('<!-- asp '+JSON.stringify(meta)+' -->\nОтвет длинный, он скопирован: вставь его сюда вместо этой строки.');if(el)el.textContent='Ответ длинный — он скопирован. В открывшейся форме вставь его в поле и нажми Create.'}
-  else if(el)el.textContent='Открылась форма GitHub — нажми там зелёную кнопку Create. Потом напиши мне «проверь», или я проверю сам вечером.';
+  else if(el)el.textContent='Открылась форма GitHub — нажми там зелёную кнопку Create. Потом напиши мне в чате «проверь».';
   window.open(url,'_blank','noopener');}
 
 /* ---------- SELF-CHECK ---------- */

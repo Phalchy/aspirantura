@@ -14,7 +14,7 @@
    COLOUR light paper / deep night ground, white cards, vivid blue accent, module tiles in their own hues; amber/blue/green statuses
    TYPE Onest for everything (made for Cyrillic), weights 500–800
    LAYOUT top bar + centred 1200px; home = main column (hero, modules) + aside (countdown, today, plan); phone = one column + bottom tabs */
-:root{color-scheme:light dark;--bg:light-dark(#f3f4f8,#0b0d12);--card:light-dark(#ffffff,#141821);--ink:light-dark(#10131c,#eceef4);--mut:light-dark(#687086,#8f97ab);--line:light-dark(#e6e8ef,#222837);--acc:light-dark(#4353ff,#7d89ff);--accs:light-dark(#eef0ff,#1a2036);--ok:#12b76a;--oks:light-dark(#e7f8ef,#0f2a1f);--warn:#f79009;--warns:light-dark(#fff4e5,#2e2010);--bad:light-dark(#e5372b,#ff7a70);--bads:light-dark(#fdecea,#341716);--sh:light-dark(0 1px 2px rgba(16,19,40,.05),0 1px 2px rgba(0,0,0,.4))}
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f8,#0b0d12);--card:light-dark(#ffffff,#141821);--ink:light-dark(#10131c,#eceef4);--mut:light-dark(#687086,#8f97ab);--line:light-dark(#e6e8ef,#222837);--acc:light-dark(#4353ff,#7d89ff);--accs:light-dark(#eef0ff,#1a2036);--ok:#12b76a;--oks:light-dark(#e7f8ef,#0f2a1f);--warn:#f79009;--warns:light-dark(#fff4e5,#2e2010);--bad:light-dark(#e5372b,#ff7a70);--bads:light-dark(#fdecea,#341716);--onacc:light-dark(#fff,#0b0d12);--sh:light-dark(0 1px 2px rgba(16,19,40,.05),0 1px 2px rgba(0,0,0,.4))}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,7 +30,7 @@ button{font-family:inherit}
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topin{max-width:1200px;margin:0 auto;padding:12px max(16px,3vw);display:flex;align-items:center;gap:20px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:17px;letter-spacing:-.02em;margin-right:auto}
-.logo i{width:34px;height:34px;border-radius:10px;background:var(--acc);display:grid;place-items:center}
+.logo i{width:34px;height:34px;border-radius:10px;background:#3d4ef5;display:grid;place-items:center}
 .logo i svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round}
 .tabsnav{display:flex;gap:4px}
 .tabsnav a{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;min-height:42px}
@@ -43,12 +43,12 @@ button{font-family:inherit}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--sh)}
 .homegrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
 .aside{display:grid;gap:16px;position:sticky;top:84px}
-.hero{position:relative;overflow:hidden;border-radius:24px;padding:28px;background:var(--acc);color:#fff;margin-bottom:22px}
+.hero{position:relative;overflow:hidden;border-radius:24px;padding:28px;background:#3d4ef5;color:#fff;margin-bottom:22px}
 .hero h1{color:#fff;max-width:20ch}
 .hero p{color:rgba(255,255,255,.85);margin:10px 0 20px;max-width:46ch}
 .hero .deco{position:absolute;right:-10px;bottom:-6px;width:min(46%,380px);height:auto;opacity:.95;pointer-events:none}
 .hero .go{display:inline-flex;align-items:center;gap:14px;background:#fff;color:#10131c;text-decoration:none;border-radius:16px;padding:12px 18px 12px 12px;font-weight:700;position:relative;max-width:100%}
-.hero .go i{width:40px;height:40px;border-radius:12px;background:var(--acc);color:#fff;display:grid;place-items:center;font-style:normal;flex:none}
+.hero .go i{width:40px;height:40px;border-radius:12px;background:#3d4ef5;color:#fff;display:grid;place-items:center;font-style:normal;flex:none}
 .hero .go small{display:block;color:#687086;font-weight:500;font-size:13px}
 .hero .go span{min-width:0}
 .sech{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:6px 0 14px}
@@ -93,7 +93,7 @@ button{font-family:inherit}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
 .stats b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em}
 .stats span{font-size:12px;color:var(--mut);line-height:1.3;display:block}
-.btn{font:600 15px Onest,sans-serif;border:0;background:var(--acc);color:#fff;border-radius:14px;padding:12px 20px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn{font:600 15px Onest,sans-serif;border:0;background:var(--acc);color:var(--onacc);border-radius:14px;padding:12px 20px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .btn.ghost:hover{border-color:var(--acc)}
 .btn.soft{background:var(--accs);color:var(--acc)}
@@ -118,7 +118,7 @@ button{font-family:inherit}
 .les .st.s1{border-color:var(--warn);background:var(--warns)}.les .st.s2{border-color:var(--acc);background:var(--acc)}.les .st.s3{border-color:var(--ok);background:var(--ok)}
 .les .no{font-weight:700;color:var(--mut);font-size:14px;white-space:nowrap}
 .les small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
-.lhead{margin-bottom:18px}
+.lhead{margin-bottom:18px}.narrow{max-width:860px;margin:0 auto}
 .crumb{color:var(--mut);font-size:14px;text-decoration:none;display:inline-block;margin-bottom:12px}
 .lmeta{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:20px}
@@ -128,7 +128,7 @@ button{font-family:inherit}
 .stepper div b{display:block;color:var(--ink);font-weight:600;font-size:14px}
 .ltabs{display:flex;gap:4px;padding:5px;background:var(--card);border:1px solid var(--line);border-radius:16px;margin:18px 0 22px;width:fit-content;max-width:100%}
 .ltabs button{font:600 15px Onest,sans-serif;border:0;background:transparent;color:var(--mut);border-radius:12px;padding:10px 18px;min-height:42px;cursor:pointer}
-.ltabs button.on{background:var(--acc);color:#fff}
+.ltabs button.on{background:var(--acc);color:var(--onacc)}
 .read{max-width:740px}
 .read p{font-size:17.5px;line-height:1.75}
 .read ol,.read ul{font-size:17px;line-height:1.7;padding-left:1.3em}
@@ -322,7 +322,7 @@ let courseF='all';
 const stIcon=st=>'<span class="st s'+st+'">'+(st>=2?I(ICO.check):'')+'</span>';
 function vCourse(){const f={all:()=>true,new:q=>qs(q.id).st===0,work:q=>qs(q.id).st===1||qs(q.id).st===2,done:q=>qs(q.id).st===3};
   const body=MODS.map(m=>{const it=Q.filter(q=>q.sec===m.sec&&f[courseF](q));if(!it.length)return '';return '<section class="card modsec" id="mod-'+m.sec.replace('.','-')+'"><div class="hd">'+tile(m)+'<div><h2>'+esc(m.t)+'</h2><div class="note">'+esc(m.d)+'</div></div></div><ul class="les">'+it.map(q=>{const s=qs(q.id);return '<li><a href="#'+hid(q.id)+'">'+stIcon(s.st)+'<span class="no">'+q.id+'</span><span>'+esc(q.t)+'<small>'+diffTxt(q.d)+(s.best!=null?' · тест '+s.best+'/10':'')+(s.oral!=null?' · устно '+s.oral+'/15':'')+(content(q.id)?'':' · конспект скоро')+'</small></span><span class="chip c'+s.st+'">'+STN[s.st]+'</span></a></li>'}).join('')+'</ul></section>'}).join('');
-  return '<div class="lhead"><h1>Курс</h1><p class="note" style="margin-top:8px">'+Q.length+' '+plural(Q.length,'тема','темы','тем')+' в программах трёх специальностей. Иди в любом порядке; трудные лучше взять зимой.</p></div><div class="chips" id="cf">'+[['all','Все'],['new','Не начаты'],['work','В работе'],['done','Готовы']].map(([k,l])=>'<button data-f="'+k+'" class="'+(courseF===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+(body||'<div class="card empty"><h2>Здесь пока пусто</h2><p>Смени фильтр.</p></div>')}
+  return '<div class="narrow"><div class="lhead"><h1>Курс</h1><p class="note" style="margin-top:8px">'+Q.length+' '+plural(Q.length,'тема','темы','тем')+' в программах трёх специальностей. Иди в любом порядке; трудные лучше взять зимой.</p></div><div class="chips" id="cf">'+[['all','Все'],['new','Не начаты'],['work','В работе'],['done','Готовы']].map(([k,l])=>'<button data-f="'+k+'" class="'+(courseF===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+(body||'<div class="card empty"><h2>Здесь пока пусто</h2><p>Смени фильтр.</p></div>')+'</div>'}
 
 /* ---------- QUIZ ---------- */
 let Z=null;
@@ -361,8 +361,8 @@ function vLesson(id){const q=QM[id],s=qs(id),c=content(id),m=MODM[q.sec];
   else if(LT==='test'){if(!Z||Z.key!==id)Z=mkQuiz(id,c.test.map(t=>({...t,qid:id})),sc=>{s.tries++;s.best=Math.max(s.best??0,sc);if(sc>=8){setSt(id,2);if((s.oral??0)>=12)setSt(id,3)}else setSt(id,1);save()});body=quizHtml(Z)}
   else if(LT==='cards')body=cardsHtml(c.cards.map((x,i)=>[id,i]),'l'+id);
   else body=oralHtml(q);
-  return '<div class="lhead"><a class="crumb" href="#course">Курс / '+esc(m.t)+'</a><h1>'+esc(q.t)+'</h1><div class="lmeta"><span class="chip">Тема '+q.id+'</span><span class="chip">'+esc(SPECS[q.spec])+'</span><span class="chip">'+diffTxt(q.d)+'</span><span class="chip c'+s.st+'">'+STN[s.st]+'</span></div><div class="stepper">'+stp.map(x=>'<div class="'+(x[1]?'ok':'')+'"><b>'+x[0]+'</b>'+esc(x[2])+'</div>').join('')+'</div></div>'+
-  '<div class="ltabs" id="lt">'+[['sum','Конспект'],['test','Тест'],['cards','Карточки'],['oral','Устно']].map(([k,l])=>'<button data-lt="'+k+'" class="'+(LT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body}
+  return '<div class="narrow"><div class="lhead"><a class="crumb" href="#course">Курс / '+esc(m.t)+'</a><h1>'+esc(q.t)+'</h1><div class="lmeta"><span class="chip">Тема '+q.id+'</span><span class="chip">'+esc(SPECS[q.spec])+'</span><span class="chip">'+diffTxt(q.d)+'</span><span class="chip c'+s.st+'">'+STN[s.st]+'</span></div><div class="stepper">'+stp.map(x=>'<div class="'+(x[1]?'ok':'')+'"><b>'+x[0]+'</b>'+esc(x[2])+'</div>').join('')+'</div></div>'+
+  '<div class="ltabs" id="lt">'+[['sum','Конспект'],['test','Тест'],['cards','Карточки'],['oral','Устно']].map(([k,l])=>'<button data-lt="'+k+'" class="'+(LT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
 function sumHtml(c){return '<div class="read"><details class="callout alt" style="margin-top:0"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Формулировка из программы</summary><p style="margin:10px 0 0;font-size:16px">'+esc(QM[lastId].full)+'</p></details>'+c.summary.split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+
   '<div class="callout"><h3>План письменного ответа</h3><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></div><h3>Схема для экзамена</h3><p>'+esc(c.scheme)+'</p><h3>Пример из нефтехимии</h3><p>'+esc(c.example)+'</p>'+
   ((c.pros.length||c.cons.length)?'<div class="two">'+(c.pros.length?'<div class="callout alt"><h3>Достоинства</h3><ul>'+c.pros.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+(c.cons.length?'<div class="callout alt"><h3>Недостатки</h3><ul>'+c.cons.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+'</div>':'')+
@@ -380,7 +380,7 @@ function vReview(){const pool=[];for(const q of Q){if(qs(q.id).st<1)continue;con
   if(RT==='cards')body=cardsHtml(dueCards(),'due');
   else if(RT==='mix'){if(pool.length<5)body='<div class="card empty"><h2>Пока мало материала</h2><p>Начни одну-две темы, и здесь появятся задания вразброс по всему пройденному.</p></div>';else{if(!mixZ)mixZ=mkQuiz('mix',shuffle(pool).slice(0,15));Z=mixZ;body=quizHtml(Z)}}
   else body='<div class="card">'+(S.err.length?S.err.map((e,i)=>'<div class="chk" style="cursor:default"><div style="flex:1"><b>'+esc(e.q)+'</b><div>Верно: '+esc(e.right)+'</div><div class="note">'+esc(e.e)+' · тема '+esc(e.qid)+'</div></div><button class="btn ghost" data-er="'+i+'">Разобрался</button></div>').join(''):'<div class="empty"><h2>Ошибок нет</h2><p>Сюда сами попадают ошибки из тестов.</p></div>')+'</div>';
-  return '<div class="lhead"><h1>Повторение</h1><p class="note" style="margin-top:8px">Вытаскивать ответ из памяти полезнее, чем перечитывать.</p></div><div class="ltabs" id="rt">'+[['cards','Карточки · '+dueCards().length],['mix','Смешанный тест'],['err','Ошибки · '+S.err.length]].map(([k,l])=>'<button data-rt="'+k+'" class="'+(RT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body}
+  return '<div class="narrow"><div class="lhead"><h1>Повторение</h1><p class="note" style="margin-top:8px">Вытаскивать ответ из памяти полезнее, чем перечитывать.</p></div><div class="ltabs" id="rt">'+[['cards','Карточки · '+dueCards().length],['mix','Смешанный тест'],['err','Ошибки · '+S.err.length]].map(([k,l])=>'<button data-rt="'+k+'" class="'+(RT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
 
 /* ---------- EXAM ---------- */
 let EX=null,exTimer=null;
@@ -388,15 +388,15 @@ function pickTicket(spec){const items=Q.filter(q=>q.spec===spec);if(spec==='233'
 function examPrompt(ex){return 'Это билет вступительного экзамена в аспирантуру УГНТУ ('+SPECS[ex.spec]+'), письменный ответ за 40 минут. Оцени билет целиком по 15-балльной шкале строго, как комиссия (9 — минимум), разбери каждый вопрос и задай 3 дополнительных вопроса.\n\n'+ex.qs.map((id,i)=>'Вопрос '+(i+1)+' ('+id+'): «'+QM[id].full+'»\nМой ответ:\n'+(ex.ans[i]||'(нет ответа)')).join('\n\n')}
 function oralPrompt(q,ans){return 'Оцени мой ответ на вопрос вступительного экзамена в аспирантуру УГНТУ ('+SPECS[q.spec]+') по 15-балльной шкале, строго как комиссия (9 — минимум). Скажи, что хорошо, чего не хватило, где ошибки, и задай 3 дополнительных вопроса.\n\nВопрос '+q.id+': «'+q.full+'»\n\nМой ответ:\n'+ans}
 async function copyText(t,el){let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}if(!ok){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(e){}ta.remove()}if(el)el.textContent=ok?'Скопировано. Вставь в чат с Claude, а оценку впиши сюда.':'Не удалось скопировать, выдели текст вручную.';return ok}
-function vExam(){const hist=S.ex.slice(-8).reverse();let h='<div class="lhead"><h1>Билет на время</h1><p class="note" style="margin-top:8px">Два вопроса из разных разделов, 40 минут, письменный ответ — как на настоящем экзамене.</p></div>';
+function vExam(){const hist=S.ex.slice(-8).reverse();let h='<div class="narrow"><div class="lhead"><h1>Билет на время</h1><p class="note" style="margin-top:8px">Два вопроса из разных разделов, 40 минут, письменный ответ — как на настоящем экзамене.</p></div>';
   if(!EX)h+='<div class="card read"><h2>Вытянуть билет</h2><p class="note" style="margin-top:6px">После ответа скопируй билет и вставь в чат с Claude — я оценю по 15-балльной шкале и задам допвопросы.</p><div class="row" style="margin-top:14px"><select id="exSpec"><option value="233">2.3.3 Автоматизация ТП</option><option value="2211">2.2.11 ИИУС</option></select><button class="btn" id="exStart">Вытянуть билет</button></div></div>';
   else h+='<div class="card read"><div class="row" style="justify-content:space-between"><span class="timer" id="exClock">40:00</span><button class="btn ghost" id="exDrop">Отменить</button></div>'+EX.qs.map((id,i)=>'<h3>'+(i+1)+'. '+esc(QM[id].t)+' <span class="chip">'+id+'</span></h3><p class="note">'+esc(QM[id].full)+'</p><textarea id="ex'+i+'">'+esc(EX.ans[i]||'')+'</textarea>').join('')+'<div class="row" style="margin-top:16px"><button class="btn" id="exCopy">Скопировать для проверки</button></div><p class="note" id="exSt" style="margin-top:8px"></p><div class="row" style="margin-top:14px"><label for="exScore" style="font-weight:600">Оценка, из 15</label><input type="text" inputmode="numeric" id="exScore" style="max-width:90px"><button class="btn ghost" id="exSave">Сохранить в историю</button></div></div>';
   if(hist.length)h+='<div class="card read" style="margin-top:16px"><h2 style="margin-bottom:8px">История</h2>'+hist.map(e=>'<div class="hist"><b>'+esc(e.score)+'/15</b><div><div class="pb"><i style="width:'+(Math.max(0,Math.min(15,+e.score||0))/15*100)+'%"></i></div><div class="note">'+esc(fmtD(e.d))+' · '+esc((e.qs||[]).join(', '))+'</div></div></div>').join('')+'</div>';
-  return h}
+  return h+'</div>'}
 
 /* ---------- EXTRA ---------- */
-function vExtra(){return '<div class="lhead"><h1>Дополнительные баллы</h1><p class="note" style="margin-top:8px">В УГНТУ их считают, только если за экзамен у поступающих поровну. При двух претендентах на место так бывает, поэтому их стоит набрать.</p></div><div class="card read">'+EXTRA.map(([k,t,p,d])=>'<label class="chk"><input type="checkbox" data-x="'+k+'" '+(S.extra[k]?'checked':'')+'><div><b>'+esc(t)+'</b><div class="note">'+esc(d)+'</div></div><span class="pts">'+(p==='—'?'':'+'+p)+'</span></label>').join('')+'<p class="note" style="margin-top:14px">По <a href="https://pk.rusoil.net/page/individualnye-dostizheniya-postupayushchego-v-aspiranturu">правилам 2026 года</a>. Суммируются ли две статьи одного вида — уточнить в приёмной комиссии: pkugntu@mail.ru, 8 800 55-14-528.</p></div>'+
-  '<div class="card read" style="margin-top:16px"><h2>Перенос прогресса</h2><p class="note" style="margin-top:6px">Прогресс хранится в браузере. Чтобы перенести его на телефон или другой компьютер, скопируй код здесь и вставь там.</p><div class="row"><button class="btn" id="dCopy">Скопировать код</button></div><p class="note" id="dSt" style="margin-top:8px"></p><textarea id="dIn" style="min-height:90px" placeholder="Вставь код прогресса с другого устройства"></textarea><div class="row" style="margin-top:10px"><button class="btn ghost" id="dLoad">Загрузить прогресс</button></div></div>'}
+function vExtra(){return '<div class="narrow"><div class="lhead"><h1>Дополнительные баллы</h1><p class="note" style="margin-top:8px">В УГНТУ их считают, только если за экзамен у поступающих поровну. При двух претендентах на место так бывает, поэтому их стоит набрать.</p></div><div class="card read">'+EXTRA.map(([k,t,p,d])=>'<label class="chk"><input type="checkbox" data-x="'+k+'" '+(S.extra[k]?'checked':'')+'><div><b>'+esc(t)+'</b><div class="note">'+esc(d)+'</div></div><span class="pts">'+(p==='—'?'':'+'+p)+'</span></label>').join('')+'<p class="note" style="margin-top:14px">По <a href="https://pk.rusoil.net/page/individualnye-dostizheniya-postupayushchego-v-aspiranturu">правилам 2026 года</a>. Суммируются ли две статьи одного вида — уточнить в приёмной комиссии: pkugntu@mail.ru, 8 800 55-14-528.</p></div>'+
+  '<div class="card read" style="margin-top:16px"><h2>Перенос прогресса</h2><p class="note" style="margin-top:6px">Прогресс хранится в браузере. Чтобы перенести его на телефон или другой компьютер, скопируй код здесь и вставь там.</p><div class="row"><button class="btn" id="dCopy">Скопировать код</button></div><p class="note" id="dSt" style="margin-top:8px"></p><textarea id="dIn" style="min-height:90px" placeholder="Вставь код прогресса с другого устройства"></textarea><div class="row" style="margin-top:10px"><button class="btn ghost" id="dLoad">Загрузить прогресс</button></div></div></div>'}
 
 /* ---------- ROUTER ---------- */
 let lastR='',lastId=null;

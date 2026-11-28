@@ -14,7 +14,7 @@
    COLOUR light paper / deep night ground, white cards, vivid blue accent, module tiles in their own hues; amber/blue/green statuses
    TYPE Onest for everything (made for Cyrillic), weights 500–800
    LAYOUT top bar + centred 1200px; home = main column (hero, modules) + aside (countdown, today, plan); phone = one column + bottom tabs */
-:root{color-scheme:light dark;--bg:light-dark(#f3f4f8,#0b0d12);--card:light-dark(#ffffff,#141821);--ink:light-dark(#10131c,#eceef4);--mut:light-dark(#687086,#8f97ab);--line:light-dark(#e6e8ef,#222837);--acc:light-dark(#4353ff,#7d89ff);--accs:light-dark(#eef0ff,#1a2036);--ok:#12b76a;--oks:light-dark(#e7f8ef,#0f2a1f);--warn:#f79009;--warns:light-dark(#fff4e5,#2e2010);--bad:light-dark(#e5372b,#ff7a70);--bads:light-dark(#fdecea,#341716);--onacc:light-dark(#fff,#0b0d12);--sh:light-dark(0 1px 2px rgba(16,19,40,.05),0 1px 2px rgba(0,0,0,.4))}
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f8,#0b0d12);--card:light-dark(#ffffff,#141821);--ink:light-dark(#10131c,#eceef4);--mut:light-dark(#687086,#8f97ab);--line:light-dark(#e6e8ef,#222837);--acc:light-dark(#4353ff,#7d89ff);--accs:light-dark(#eef0ff,#1a2036);--ok:#12b76a;--oks:light-dark(#e7f8ef,#0f2a1f);--warn:#f79009;--warns:light-dark(#fff4e5,#2e2010);--bad:light-dark(#e5372b,#ff7a70);--bads:light-dark(#fdecea,#341716);--sh:light-dark(0 1px 2px rgba(16,19,40,.05),0 1px 2px rgba(0,0,0,.4))}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,7 +30,7 @@ button{font-family:inherit}
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topin{max-width:1200px;margin:0 auto;padding:12px max(16px,3vw);display:flex;align-items:center;gap:20px}
 .logo{display:flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:800;font-size:17px;letter-spacing:-.02em;margin-right:auto}
-.logo i{width:34px;height:34px;border-radius:10px;background:#3d4ef5;display:grid;place-items:center}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--acc);display:grid;place-items:center}
 .logo i svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round}
 .tabsnav{display:flex;gap:4px}
 .tabsnav a{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;min-height:42px}
@@ -43,12 +43,12 @@ button{font-family:inherit}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--sh)}
 .homegrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
 .aside{display:grid;gap:16px;position:sticky;top:84px}
-.hero{position:relative;overflow:hidden;border-radius:24px;padding:28px;background:#3d4ef5;color:#fff;margin-bottom:22px}
+.hero{position:relative;overflow:hidden;border-radius:24px;padding:28px;background:var(--acc);color:#fff;margin-bottom:22px}
 .hero h1{color:#fff;max-width:20ch}
 .hero p{color:rgba(255,255,255,.85);margin:10px 0 20px;max-width:46ch}
 .hero .deco{position:absolute;right:-10px;bottom:-6px;width:min(46%,380px);height:auto;opacity:.95;pointer-events:none}
 .hero .go{display:inline-flex;align-items:center;gap:14px;background:#fff;color:#10131c;text-decoration:none;border-radius:16px;padding:12px 18px 12px 12px;font-weight:700;position:relative;max-width:100%}
-.hero .go i{width:40px;height:40px;border-radius:12px;background:#3d4ef5;color:#fff;display:grid;place-items:center;font-style:normal;flex:none}
+.hero .go i{width:40px;height:40px;border-radius:12px;background:var(--acc);color:#fff;display:grid;place-items:center;font-style:normal;flex:none}
 .hero .go small{display:block;color:#687086;font-weight:500;font-size:13px}
 .hero .go span{min-width:0}
 .sech{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:6px 0 14px}
@@ -93,7 +93,7 @@ button{font-family:inherit}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
 .stats b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em}
 .stats span{font-size:12px;color:var(--mut);line-height:1.3;display:block}
-.btn{font:600 15px Onest,sans-serif;border:0;background:var(--acc);color:var(--onacc);border-radius:14px;padding:12px 20px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn{font:600 15px Onest,sans-serif;border:0;background:var(--acc);color:#fff;border-radius:14px;padding:12px 20px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .btn.ghost:hover{border-color:var(--acc)}
 .btn.soft{background:var(--accs);color:var(--acc)}
@@ -118,7 +118,7 @@ button{font-family:inherit}
 .les .st.s1{border-color:var(--warn);background:var(--warns)}.les .st.s2{border-color:var(--acc);background:var(--acc)}.les .st.s3{border-color:var(--ok);background:var(--ok)}
 .les .no{font-weight:700;color:var(--mut);font-size:14px;white-space:nowrap}
 .les small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
-.lhead{margin-bottom:18px}.narrow{max-width:860px;margin:0 auto}
+.lhead{margin-bottom:18px}
 .crumb{color:var(--mut);font-size:14px;text-decoration:none;display:inline-block;margin-bottom:12px}
 .lmeta{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:20px}
@@ -128,7 +128,7 @@ button{font-family:inherit}
 .stepper div b{display:block;color:var(--ink);font-weight:600;font-size:14px}
 .ltabs{display:flex;gap:4px;padding:5px;background:var(--card);border:1px solid var(--line);border-radius:16px;margin:18px 0 22px;width:fit-content;max-width:100%}
 .ltabs button{font:600 15px Onest,sans-serif;border:0;background:transparent;color:var(--mut);border-radius:12px;padding:10px 18px;min-height:42px;cursor:pointer}
-.ltabs button.on{background:var(--acc);color:var(--onacc)}
+.ltabs button.on{background:var(--acc);color:#fff}
 .read{max-width:740px}
 .read p{font-size:17.5px;line-height:1.75}
 .read ol,.read ul{font-size:17px;line-height:1.7;padding-left:1.3em}
@@ -186,13 +186,42 @@ select{width:auto;min-height:48px}
 .bottom{display:none}
 @media(max-width:1020px){.homegrid{grid-template-columns:minmax(0,1fr)}.aside{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.tabsnav{display:none}.bottom{display:flex;position:fixed;z-index:10;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}.bottom a{flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:var(--mut);text-decoration:none;padding:6px 2px;min-height:52px;border-radius:12px}.bottom a svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.bottom a.on{color:var(--acc)}}
-@media(max-width:640px){.logo{font-size:15px}.days{font-size:13px;padding:7px 10px}.page{padding-top:18px;padding-inline:14px}.mods{grid-template-columns:minmax(0,1fr)}.aside{grid-template-columns:minmax(0,1fr)}.hero{padding:22px;border-radius:20px}.hero .deco{opacity:.25;width:70%}.hero .go{width:100%}.stepper{gap:4px}.stepper div{font-size:11px}.stepper div b{font-size:12px}.ltabs{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.ltabs button{padding:10px 4px;font-size:14px}.two{grid-template-columns:minmax(0,1fr)}.qq{font-size:19px}.les a{grid-template-columns:26px 3em minmax(0,1fr)}.les a .chip{display:none}.card{padding:18px;border-radius:18px}.flip .f strong{font-size:23px}.flip .f span{font-size:17px}.cardctl .btn{min-width:0;flex:1}}
+@media(max-width:640px){.logo span{display:none}.page{padding-top:18px;padding-inline:14px}.mods{grid-template-columns:minmax(0,1fr)}.aside{grid-template-columns:minmax(0,1fr)}.hero{padding:22px;border-radius:20px}.hero .deco{opacity:.25;width:70%}.hero .go{width:100%}.stepper{gap:4px}.stepper div{font-size:11px}.stepper div b{font-size:12px}.ltabs{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.ltabs button{padding:10px 4px;font-size:14px}.two{grid-template-columns:minmax(0,1fr)}.qq{font-size:19px}.les a{grid-template-columns:26px 3em minmax(0,1fr)}.les a .chip{display:none}.card{padding:18px;border-radius:18px}.flip .f strong{font-size:23px}.flip .f span{font-size:17px}.cardctl .btn{min-width:0;flex:1}}
 @media(prefers-reduced-motion:reduce){.flip .in,.mod{transition:none}}
+.days{display:flex;gap:10px;align-items:center;padding:6px 12px}
+.fl{display:inline-flex;align-items:center;gap:4px;color:var(--mut);font-weight:700}
+.fl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.fl.lit{color:#ff7a1a}.fl.lit svg{fill:#ffb02e;stroke:#ff7a1a}
+.xp{color:var(--mut);font-weight:600}.xp b{color:var(--acc)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:30;max-width:calc(100% - 32px);text-align:center;box-shadow:0 12px 30px -12px rgba(0,0,0,.45)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.goal{display:flex;gap:16px;align-items:center}
+.goal b{display:block;font-size:20px;font-weight:800}
+.goal span{display:block;color:var(--mut);font-size:14px}
+.goal .fl{display:inline-flex;margin-top:6px;font-size:14px}
+.lvl{margin-top:16px}.lvl b{font-weight:700}.lvl .pb{margin-top:8px}
+.peek{margin:14px 0;border:1px dashed var(--line);border-radius:14px;padding:10px 14px}
+.peek summary{cursor:pointer;font-weight:600;color:var(--acc)}
+.peek ol{margin:8px 0 0;padding-left:1.3em}
+.sc{margin-top:18px;padding:18px;border-radius:16px;background:var(--bg)}
+.keys{list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px}
+.keys li{display:flex;gap:8px;align-items:flex-start;font-size:15px}
+.keys li::before{content:"";width:18px;height:18px;border-radius:50%;flex:none;margin-top:2px;background:var(--line)}
+.keys li.ok::before{background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.keys li.no{color:var(--mut)}
+.tips{border-top:1px solid var(--line);padding-top:10px;margin-top:6px}
+.tips p{font-size:15px;margin:6px 0}
+.gsc{display:inline-grid;place-items:center;min-width:64px;height:48px;padding:0 10px;border-radius:14px;font-weight:800;font-size:19px;flex:none}
+.gsc.ok{background:var(--oks);color:light-dark(#067647,#4ade94)}.gsc.mid{background:var(--warns);color:light-dark(#9a5b00,#ffc35c)}.gsc.bad{background:var(--bads);color:var(--bad)}
+.grade{padding:16px 0}.grade+.grade{border-top:1px solid var(--line)}.grade.old{opacity:.75}
+.grade h3{font-size:15px;margin:14px 0 6px}.grade ul,.grade ol{margin:0;padding-left:1.3em;font-size:15px}
+.callout.next{background:var(--card);border:2px solid var(--acc)}
+@media(max-width:640px){.keys{grid-template-columns:minmax(0,1fr)}.days{gap:8px;padding:6px 10px}.xp{font-size:13px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="topin">
-  <a class="logo" href="#home"><i><svg viewBox="0 0 24 24"><path d="M4 18h3l3-10 4 8 2-4h4"/></svg></i>Пульт подготовки</a>
+  <a class="logo" href="#home"><i><svg viewBox="0 0 24 24"><path d="M4 18h3l3-10 4 8 2-4h4"/></svg></i><span>Пульт подготовки</span></a>
   <nav class="tabsnav" id="nav"></nav>
   <span class="days" id="days"></span>
 </div></header>
@@ -242,7 +271,7 @@ const hid=id=>'q-'+id.replace(/\./g,'-');
 const fromHid=h=>{const s=h.slice(2).replace(/-/g,'.');return QM[s]?s:null};
 
 const BUILTIN=window.CONTENT||{};
-const normC=c=>{if(!c)return null;const o={summary:String(c.summary||''),plan:(c.plan||[]).map(String),scheme:String(c.scheme||''),example:String(c.example||''),pros:(c.pros||[]).map(String),cons:(c.cons||[]).map(String),cards:(c.cards||[]).map(x=>Array.isArray(x)?[String(x[0]),String(x[1])]:[String(x.f||''),String(x.b||'')]).filter(x=>x[0]&&x[1]),test:(c.test||[]).map(x=>Array.isArray(x)?{q:String(x[0]),o:x[1].map(String),a:+x[2],e:String(x[3]||'')}:{q:String(x.q||''),o:(x.o||[]).map(String),a:+x.a,e:String(x.e||'')}).filter(t=>t.q&&t.o.length>=2&&Number.isInteger(t.a)&&t.a>=0&&t.a<t.o.length),follow:(c.follow||[]).map(String)};return o.summary&&o.test.length>=5?o:null};
+const normC=c=>{if(!c)return null;const o={summary:String(c.summary||''),plan:(c.plan||[]).map(String),scheme:String(c.scheme||''),example:String(c.example||''),pros:(c.pros||[]).map(String),cons:(c.cons||[]).map(String),cards:(c.cards||[]).map(x=>Array.isArray(x)?[String(x[0]),String(x[1])]:[String(x.f||''),String(x.b||'')]).filter(x=>x[0]&&x[1]),test:(c.test||[]).map(x=>Array.isArray(x)?{q:String(x[0]),o:x[1].map(String),a:+x[2],e:String(x[3]||'')}:{q:String(x.q||''),o:(x.o||[]).map(String),a:+x.a,e:String(x.e||'')}).filter(t=>t.q&&t.o.length>=2&&Number.isInteger(t.a)&&t.a>=0&&t.a<t.o.length),follow:(c.follow||[]).map(String),keys:(c.keys||[]).filter(k=>Array.isArray(k)&&k.length===2).map(k=>[String(k[0]),String(k[1])])};return o.summary&&o.test.length>=5?o:null};
 for(const k in BUILTIN)BUILTIN[k]=normC(BUILTIN[k]);
 
 const EXTRA=[
@@ -256,16 +285,20 @@ const EXTRA=[
 ];
 const CHECK=[['2026-12-31',4,0],['2027-01-31',6,0],['2027-02-28',12,0],['2027-03-31',19,1],['2027-04-30',23,3],['2027-06-01',23,5]];
 const IVL=[1,3,7,14,30,60];
-const STN=['не начат','изучаю','тест сдан','готов'];
+const STN=['не начат','изучаю','в работе','готов'];
 
 /* ---------- STATE ---------- */
-let S={v:1,q:{},err:[],ex:[],extra:{},cards:{}};
+const REPO='Phalchy/aspirantura',GOAL=30;
+const blank=()=>({v:2,q:{},err:[],ex:[],extra:{},cards:{},xp:0,days:{},sent:{},applied:{},redo:{},flags:{}});
+let S=blank();
 const kid=id=>id.replace(/\./g,'_');
 const qs=id=>S.q[kid(id)]||(S.q[kid(id)]={st:0,best:null,tries:0,oral:null});
-const norm=o=>{const s={v:1,q:{},err:[],ex:[],extra:{},cards:{}};if(o&&typeof o==='object'){for(const k of ['q','extra','cards'])if(o[k]&&typeof o[k]==='object')s[k]=JSON.parse(JSON.stringify(o[k]));for(const k of ['err','ex'])if(Array.isArray(o[k]))s[k]=JSON.parse(JSON.stringify(o[k]))}return s};
+const norm=o=>{const s=blank();if(o&&typeof o==='object'){for(const k of ['q','extra','cards','days','sent','applied','redo','flags'])if(o[k]&&typeof o[k]==='object'&&!Array.isArray(o[k]))s[k]=JSON.parse(JSON.stringify(o[k]));for(const k of ['err','ex'])if(Array.isArray(o[k]))s[k]=JSON.parse(JSON.stringify(o[k]));s.xp=+o.xp||0}return s};
 try{const l=localStorage.getItem('asp-state');if(l)S=norm(JSON.parse(l))}catch(e){}
-for(const k in BUILTIN)BUILTIN[k]=normC(BUILTIN[k]);
 function save(){try{localStorage.setItem('asp-state',JSON.stringify(S))}catch(e){}}
+const draftGet=id=>{try{return localStorage.getItem('asp-draft-'+id)||''}catch(e){return ''}};
+const draftSet=(id,t)=>{try{localStorage.setItem('asp-draft-'+id,t)}catch(e){}};
+let GR=[];
 
 /* ---------- HELPERS ---------- */
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -281,8 +314,8 @@ const done233=()=>Q.filter(q=>q.spec==='233'&&qs(q.id).st>=2).length;
 const doneB=()=>Q.filter(q=>q.spec==='2211'&&qs(q.id).st>=2).length;
 function setSt(id,st){const s=qs(id);if(st>s.st){s.st=st;save()}}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-const I=p=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>';
-const ICO={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',course:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6"/>',review:'<rect x="3" y="6" width="14" height="14" rx="3"/><path d="M8 3h11a2 2 0 0 1 2 2v11"/>',exam:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/>',extra:'<path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/>',check:'<path d="M5 12l5 5 9-10"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',mix:'<path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>',alert:'<path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/>'};
+const I=(p,st)=>'<svg viewBox="0 0 24 24" aria-hidden="true"'+(st?' style="'+st+'"':'')+'>'+p+'</svg>';
+const ICO={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',course:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6"/>',review:'<rect x="3" y="6" width="14" height="14" rx="3"/><path d="M8 3h11a2 2 0 0 1 2 2v11"/>',exam:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/>',extra:'<path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/>',check:'<path d="M5 12l5 5 9-10"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',mix:'<path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>',pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',redo:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',wait:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>',flame:'<path d="M12 22c4.4 0 7-3 7-7 0-4-3-6-4-10-1.5 2-2 3.5-2 5-1.5-1-2.5-3-2.5-5C7 7.5 5 11 5 15c0 4 2.6 7 7 7z"/>',send:'<path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/>'};
 const MODS=[
  {sec:'3.1',t:'АСУТП',d:'Системы управления, режимы, многосвязные системы',c:['#4353ff','light-dark(#eef0ff,#1a2036)'],i:'<path d="M5 18a8 8 0 1 1 14 0"/><path d="M12 14l4-5"/><circle cx="12" cy="14" r="1.5"/>'},
  {sec:'3.2',t:'Построение АСР',d:'Расход, давление, уровень, температура, безопасность',c:['#0e9384','light-dark(#e6f6f4,#0f2826)'],i:'<path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/>'},
@@ -292,49 +325,95 @@ const MODS=[
 const MODM=Object.fromEntries(MODS.map(m=>[m.sec,m]));
 const tile=m=>'<span class="tile" style="background:'+m.c[1]+'"><svg viewBox="0 0 24 24" style="stroke:'+m.c[0]+'">'+m.i+'</svg></span>';
 
+/* ---------- XP, STREAK, LEVELS ---------- */
+const LV=[[0,'Лаборант'],[150,'Оператор'],[400,'Инженер КИПиА'],[800,'Ведущий инженер'],[1400,'Аспирант'],[2200,'Кандидат наук']];
+const level=()=>{let i=0;LV.forEach((l,k)=>{if(S.xp>=l[0])i=k});return {i,name:LV[i][1],from:LV[i][0],to:LV[i+1]?LV[i+1][0]:null}};
+const xpToday=()=>S.days[today()]||0;
+function streak(){let n=0,d=today();if(!(S.days[d]>=10))d=addDays(d,-1);while(S.days[d]>=10){n++;d=addDays(d,-1)}return n}
+function addXP(n,why){if(!n)return;const before=xpToday(),lv=level().i;S.xp+=n;S.days[today()]=before+n;save();toast('+'+n+' XP · '+why+(before<GOAL&&before+n>=GOAL?' · дневная цель выполнена!':'')+(level().i>lv?' · новый уровень: '+level().name:''));hdr()}
+function once(key,n,why){if(S.flags[key])return;S.flags[key]=1;addXP(n,why)}
+let toastT;function toast(t){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';el.setAttribute('role','status');document.body.appendChild(el)}el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),3200)}
+
 /* ---------- NAV ---------- */
 const NAV=[['home','Главная'],['course','Курс'],['review','Повторение'],['exam','Экзамен'],['extra','Баллы']];
 $('#nav').innerHTML=NAV.map(([k,t])=>'<a href="#'+k+'" data-k="'+k+'">'+I(ICO[k])+t+'</a>').join('');
 $('#bnav').innerHTML=NAV.map(([k,t])=>'<a href="#'+k+'" data-k="'+k+'">'+I(ICO[k])+t+'</a>').join('');
+function hdr(){const st=streak();$('#days').innerHTML='<span class="fl'+(xpToday()>=10?' lit':'')+'">'+I(ICO.flame)+'<b>'+st+'</b></span><span class="xp"><b>'+xpToday()+'</b>/'+GOAL+' XP</span>'}
 
 /* ---------- CARDS (SRS) ---------- */
 const cKey=(id,i)=>kid(id)+'_c'+i;
 function dueCards(){const t=today(),out=[];for(const q of Q){if(qs(q.id).st<1)continue;const c=content(q.id);if(!c)continue;c.cards.forEach((x,i)=>{const k=S.cards[cKey(q.id,i)];if(!k||k.due<=t)out.push([q.id,i])})}return out}
+const dueRedo=()=>Object.entries(S.redo).filter(([id,r])=>QM[id]&&r.due<=today()).map(([id])=>id);
+const pending=()=>Object.entries(S.sent).filter(([id,ts])=>!GR.some(g=>g.qid===id&&g.kind==='answer'&&(g.t||0)>=ts-1000)).map(([id])=>id);
+const gradesFor=id=>GR.filter(g=>g.qid===id&&g.kind==='answer').sort((a,b)=>(b.n||0)-(a.n||0));
+
+/* ---------- GRADES FROM CLAUDE ---------- */
+function applyGrades(items){let fresh=0;GR=Array.isArray(items)?items.filter(g=>g&&(QM[g.qid]||g.kind==='exam')):[];
+  for(const g of GR){const key=String(g.n);if(S.applied[key])continue;S.applied[key]=1;fresh++;const sc=Math.max(0,Math.min(15,+g.score||0));
+    if(g.kind==='exam'){S.ex.push({d:(g.date||today()).slice(0,10),spec:g.spec||'233',qs:g.qs||[],score:sc,n:g.n});S.ex=S.ex.slice(-60);addXP(20+sc,'билет проверен')}
+    else{const s=qs(g.qid);s.oral=Math.max(s.oral??0,sc);setSt(g.qid,2);const r=S.redo[g.qid]||{lvl:0};
+      if(sc>=12){r.lvl=(r.lvl||0)+1;r.due=addDays(today(),[7,14,30,60][Math.min(3,r.lvl-1)]);setSt(g.qid,3)}else{r.lvl=0;r.due=addDays(today(),2)}
+      S.redo[g.qid]=r;addXP(sc+(sc>=12?10:0),'оценка Claude '+sc+'/15')}}
+  save();if(fresh)toast('Пришли оценки Claude: '+fresh+'. Загляни в темы.');return fresh}
+async function loadGrades(){try{const r=await fetch('grades.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const j=await r.json();if(applyGrades(j.items||[])||GR.length)render()}catch(e){}}
+
+/* ---------- SUBMIT TO CLAUDE (GitHub issue) ---------- */
+async function copyText(t){let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}if(!ok){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(e){}ta.remove()}return ok}
+async function submitIssue(title,meta,body,el){const full='<!-- asp '+JSON.stringify(meta)+' -->\n'+body;
+  let url='https://github.com/'+REPO+'/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(full);
+  if(url.length>7800){await copyText(full);url='https://github.com/'+REPO+'/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent('<!-- asp '+JSON.stringify(meta)+' -->\nОтвет длинный, он скопирован: вставь его сюда вместо этой строки.');if(el)el.textContent='Ответ длинный — он скопирован. В открывшейся форме вставь его в поле и нажми Create.'}
+  else if(el)el.textContent='Открылась форма GitHub — нажми там зелёную кнопку Create. Потом напиши мне «проверь», или я проверю сам вечером.';
+  window.open(url,'_blank','noopener');}
+
+/* ---------- SELF-CHECK ---------- */
+function selfCheck(id,text){const c=content(id),keys=(c&&c.keys)||[];const hit=keys.map(([l,re])=>{let ok=false;try{ok=new RegExp(re,'i').test(text)}catch(e){}return [l,ok]});
+  const words=(text.match(/[А-Яа-яЁёA-Za-z0-9-]+/g)||[]).length;const tips=[];
+  if(words<120)tips.push('Ответ короткий ('+words+' слов). На экзамене на вопрос обычно 1–1,5 страницы, 200–350 слов.');
+  if(!/например|пример|напр\./i.test(text))tips.push('Нет примера. Добавь пример с установки: колонна, печь, реактор, НПЗ.');
+  if(!/схем|рис|ФСА|контур/i.test(text))tips.push('Не описана схема. На письменной части схема даёт заметную часть оценки — опиши, что нарисуешь.');
+  if(!/достоинств|недостат|плюс|минус|преимущ/i.test(text))tips.push('Нет достоинств и недостатков — комиссия любит про это спросить.');
+  return {hit,words,tips,pct:keys.length?Math.round(hit.filter(h=>h[1]).length/keys.length*100):null}}
 
 /* ---------- HOME ---------- */
 function plan(){const d=done233(),b=doneB();const cp=CHECK.find(c=>daysTo(c[0])>=0)||CHECK[CHECK.length-1];const past=CHECK.filter(c=>daysTo(c[0])<0).pop()||['',0,0];const behind=Math.max(0,past[1]-d)+Math.max(0,past[2]-b);return {d,b,cp,behind}}
-function nextLesson(){return Q.find(q=>q.spec!=='122'&&qs(q.id).st===1&&content(q.id))||Q.find(q=>q.spec==='233'&&qs(q.id).st===0&&content(q.id))||Q.find(q=>q.spec==='233'&&qs(q.id).st<3)||Q[0]}
+function nextLesson(){const r=dueRedo();if(r.length)return {q:QM[r[0]],w:'Ответить заново'};const q=Q.find(q=>q.spec!=='122'&&qs(q.id).st===1&&content(q.id))||Q.find(q=>q.spec==='233'&&qs(q.id).st===0&&content(q.id))||Q.find(q=>q.spec==='233'&&qs(q.id).st<3)||Q[0];return {q,w:qs(q.id).st?'Продолжить':'Начать'}}
+function ringSvg(v,max,size){const R=size/2-6,C=2*Math.PI*R,f=Math.min(1,v/max);return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 '+size+' '+size+'" style="transform:rotate(-90deg);flex:none" aria-hidden="true"><circle cx="'+size/2+'" cy="'+size/2+'" r="'+R+'" fill="none" stroke="var(--accs)" stroke-width="8"/><circle cx="'+size/2+'" cy="'+size/2+'" r="'+R+'" fill="none" stroke="'+(f>=1?'var(--ok)':'var(--acc)')+'" stroke-width="8" stroke-linecap="round" stroke-dasharray="'+C+'" stroke-dashoffset="'+C*(1-f)+'"/></svg>'}
 function vHome(){
-  const P=plan(),left=Math.max(0,daysTo('2027-06-01')),nx=nextLesson(),s=qs(nx.id);
+  const P=plan(),left=Math.max(0,daysTo('2027-06-01')),N=nextLesson(),nx=N.q;
   const remain=(23-P.d)+(5-P.b),weeks=Math.max(1,daysTo('2027-05-15')/7);
-  const due=dueCards().length,last=S.ex.length?S.ex[S.ex.length-1]:null,ready=Q.filter(q=>q.spec!=='122'&&qs(q.id).st>=3).length;
+  const due=dueCards().length,redo=dueRedo(),pend=pending(),last=S.ex.length?S.ex[S.ex.length-1]:null,ready=Q.filter(q=>q.spec!=='122'&&qs(q.id).st>=3).length,L=level(),st=streak(),xt=xpToday();
   const deco='<svg class="deco" viewBox="0 0 380 200" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,.35)" stroke-width="3" stroke-linecap="round"><path d="M0 150H90a20 20 0 0 0 20-20V80a20 20 0 0 1 20-20h250"/><path d="M200 60v90h180"/></g>'+[[60,150,0],[150,60,1],[250,60,2],[250,150,1],[330,150,0],[330,60,2]].map(([x,y,k])=>'<circle cx="'+x+'" cy="'+y+'" r="22" fill="'+['rgba(255,255,255,.18)','#fff','#ffd28a'][k]+'" stroke="#fff" stroke-width="3"/>').join('')+'</svg>';
-  const main='<section class="hero">'+deco+'<h1>Привет, Тимур! '+(P.behind?'Немного отстаём — догоним.':'Ты идёшь по плану.')+'</h1><p>До 1 июня — '+left+' '+plural(left,'день','дня','дней')+'. Осталось '+remain+' '+plural(remain,'тема','темы','тем')+', примерно '+(remain/weeks).toFixed(1).replace('.',',')+' в неделю — в любом порядке и темпе.</p><a class="go" href="#'+hid(nx.id)+'"><i>'+I('<path d="M8 5l11 7-11 7z" fill="currentColor"/>').replace('<svg','<svg style="width:18px;height:18px"')+'</i><span>'+(s.st?'Продолжить':'Начать')+': '+esc(nx.id)+'<small>'+esc(nx.t)+'</small></span></a></section>'+
-  '<div class="sech"><h2>Курс</h2><a href="#course">Все темы →</a></div><div class="mods">'+MODS.map(m=>{const it=Q.filter(q=>q.sec===m.sec),dn=it.filter(q=>qs(q.id).st>=2).length;return '<a class="mod'+(m.sec==='M'?' opt':'')+'" href="#course" data-mod="'+m.sec+'"><div class="hd">'+tile(m)+'<div><h2>'+esc(m.t)+'</h2><div class="meta">'+esc(m.d)+'</div></div></div><div class="dots">'+it.map((q,i)=>(i?'<u></u>':'')+'<i class="s'+qs(q.id).st+'" title="'+esc(q.id+' '+q.t)+'"></i>').join('')+'</div><div class="pb"><i style="width:'+(dn/it.length*100)+'%"></i></div><div class="pbl"><span>'+dn+' из '+it.length+' '+plural(it.length,'темы','тем','тем')+'</span><span>'+it.filter(q=>content(q.id)).length+' с конспектом</span></div></a>'}).join('')+'</div>';
-  const aside='<aside class="aside"><div class="card"><div class="count"><span class="big">'+left+'</span><span class="lbl">'+plural(left,'день','дня','дней')+' до дня готовности<br>1 июня 2027</span></div><div class="status '+(P.behind?'lag':'ok')+'">'+(P.behind?'Отставание: '+P.behind+' '+plural(P.behind,'тема','темы','тем'):'По плану. Следующая отметка — '+fmtD(P.cp[0]))+'</div></div>'+
-  '<div class="card"><h2 style="margin-bottom:8px">Сегодня</h2><a class="todo" href="#review"><span class="ic">'+I(ICO.review)+'</span><span><b>Карточки</b><small>интервальное повторение</small></span><span class="n">'+due+'</span></a><a class="todo" href="#mix"><span class="ic">'+I(ICO.mix)+'</span><span><b>Смешанный тест</b><small>вразброс по пройденному</small></span></a><a class="todo" href="#exam"><span class="ic">'+I(ICO.exam)+'</span><span><b>Билет на 40 минут</b><small>'+(last?'последний: '+last.score+'/15':'раз в две недели')+'</small></span></a></div>'+
-  '<div class="card"><h2 style="margin-bottom:10px">Прогресс</h2><div class="stats"><div><b>'+(P.d+P.b)+'</b><span>из 28<br>тест сдан</span></div><div><b>'+ready+'</b><span>готовы<br>к экзамену</span></div><div><b>'+S.err.length+'</b><span>в журнале<br>ошибок</span></div></div></div>'+
+  const main='<section class="hero">'+deco+'<h1>Привет, Тимур! '+(P.behind?'Немного отстаём — догоним.':'Ты идёшь по плану.')+'</h1><p>До 1 июня — '+left+' '+plural(left,'день','дня','дней')+'. Осталось '+remain+' '+plural(remain,'тема','темы','тем')+', примерно '+(remain/weeks).toFixed(1).replace('.',',')+' в неделю. Главное в каждой теме — написать ответ по памяти и получить оценку.</p><a class="go" href="#'+hid(nx.id)+'"><i>'+I('<path d="M8 5l11 7-11 7z" fill="currentColor"/>','width:18px;height:18px')+'</i><span>'+N.w+': '+esc(nx.id)+'<small>'+esc(nx.t)+'</small></span></a></section>'+
+  '<div class="sech"><h2>Курс</h2><a href="#course">Все темы →</a></div><div class="mods">'+MODS.map(m=>{const it=Q.filter(q=>q.sec===m.sec),dn=it.filter(q=>qs(q.id).st>=3).length;return '<a class="mod'+(m.sec==='M'?' opt':'')+'" href="#course" data-mod="'+m.sec+'"><div class="hd">'+tile(m)+'<div><h2>'+esc(m.t)+'</h2><div class="meta">'+esc(m.d)+'</div></div></div><div class="dots">'+it.map((q,i)=>(i?'<u></u>':'')+'<i class="s'+qs(q.id).st+'" title="'+esc(q.id+' '+q.t)+'"></i>').join('')+'</div><div class="pb"><i style="width:'+(dn/it.length*100)+'%"></i></div><div class="pbl"><span>'+dn+' из '+it.length+' готово</span><span>'+it.filter(q=>content(q.id)).length+' с конспектом</span></div></a>'}).join('')+'</div>';
+  const todo=[];
+  redo.forEach(id=>todo.push('<a class="todo" href="#'+hid(id)+'"><span class="ic">'+I(ICO.redo)+'</span><span><b>Ответить заново: '+id+'</b><small>повторение по расписанию</small></span></a>'));
+  todo.push('<a class="todo" href="#review"><span class="ic">'+I(ICO.review)+'</span><span><b>Карточки</b><small>термины, 3–5 минут</small></span><span class="n">'+due+'</span></a>');
+  if(pend.length)todo.push('<div class="todo"><span class="ic">'+I(ICO.wait)+'</span><span><b>Ждут проверки</b><small>'+esc(pend.join(', '))+' — напиши мне «проверь»</small></span><span class="n">'+pend.length+'</span></div>');
+  todo.push('<a class="todo" href="#exam"><span class="ic">'+I(ICO.exam)+'</span><span><b>Билет на 40 минут</b><small>'+(last?'последний: '+last.score+'/15':'раз в две недели')+'</small></span></a>');
+  const aside='<aside class="aside"><div class="card"><div class="goal">'+ringSvg(xt,GOAL,84)+'<div><b>'+xt+' / '+GOAL+' XP</b><span>'+(xt>=GOAL?'Цель на сегодня выполнена':'дневная цель')+'</span><span class="fl'+(xt>=10?' lit':'')+'">'+I(ICO.flame)+st+' '+plural(st,'день','дня','дней')+' подряд</span></div></div><div class="lvl"><div class="row" style="justify-content:space-between"><b>'+esc(L.name)+'</b><span class="note">'+S.xp+(L.to?' / '+L.to:'')+' XP</span></div><div class="pb"><i style="width:'+(L.to?(S.xp-L.from)/(L.to-L.from)*100:100)+'%"></i></div></div></div>'+
+  '<div class="card"><h2 style="margin-bottom:8px">Сегодня</h2>'+todo.join('')+'</div>'+
+  '<div class="card"><div class="count"><span class="big">'+left+'</span><span class="lbl">'+plural(left,'день','дня','дней')+' до дня готовности<br>1 июня 2027</span></div><div class="status '+(P.behind?'lag':'ok')+'">'+(P.behind?'Отставание: '+P.behind+' '+plural(P.behind,'тема','темы','тем'):'По плану. Следующая отметка — '+fmtD(P.cp[0]))+'</div><div class="stats" style="margin-top:14px"><div><b>'+(P.d+P.b)+'</b><span>из 28<br>в работе</span></div><div><b>'+ready+'</b><span>оценка<br>12+</span></div><div><b>'+S.err.length+'</b><span>в журнале<br>ошибок</span></div></div></div>'+
   '<div class="card"><h2 style="margin-bottom:4px">План по месяцам</h2><ul class="plan">'+CHECK.map(c=>{const isNow=c===P.cp,done=daysTo(c[0])<0||(P.d>=c[1]&&P.b>=c[2]);return '<li class="'+(done&&!isNow?'done':isNow?'now':'')+'"><span>'+(c[1]===23&&c[2]===5?'Всё повторено':c[1]+'/23'+(c[2]?' · 2.2.11: '+c[2]+'/5':''))+'</span><span>'+esc(fmtD(c[0]))+'</span></li>'}).join('')+'</ul></div></aside>';
   return '<div class="homegrid"><div>'+main+'</div>'+aside+'</div>'}
 
 /* ---------- COURSE ---------- */
 let courseF='all';
-const stIcon=st=>'<span class="st s'+st+'">'+(st>=2?I(ICO.check):'')+'</span>';
-function vCourse(){const f={all:()=>true,new:q=>qs(q.id).st===0,work:q=>qs(q.id).st===1||qs(q.id).st===2,done:q=>qs(q.id).st===3};
-  const body=MODS.map(m=>{const it=Q.filter(q=>q.sec===m.sec&&f[courseF](q));if(!it.length)return '';return '<section class="card modsec" id="mod-'+m.sec.replace('.','-')+'"><div class="hd">'+tile(m)+'<div><h2>'+esc(m.t)+'</h2><div class="note">'+esc(m.d)+'</div></div></div><ul class="les">'+it.map(q=>{const s=qs(q.id);return '<li><a href="#'+hid(q.id)+'">'+stIcon(s.st)+'<span class="no">'+q.id+'</span><span>'+esc(q.t)+'<small>'+diffTxt(q.d)+(s.best!=null?' · тест '+s.best+'/10':'')+(s.oral!=null?' · устно '+s.oral+'/15':'')+(content(q.id)?'':' · конспект скоро')+'</small></span><span class="chip c'+s.st+'">'+STN[s.st]+'</span></a></li>'}).join('')+'</ul></section>'}).join('');
-  return '<div class="narrow"><div class="lhead"><h1>Курс</h1><p class="note" style="margin-top:8px">'+Q.length+' '+plural(Q.length,'тема','темы','тем')+' в программах трёх специальностей. Иди в любом порядке; трудные лучше взять зимой.</p></div><div class="chips" id="cf">'+[['all','Все'],['new','Не начаты'],['work','В работе'],['done','Готовы']].map(([k,l])=>'<button data-f="'+k+'" class="'+(courseF===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+(body||'<div class="card empty"><h2>Здесь пока пусто</h2><p>Смени фильтр.</p></div>')+'</div>'}
+const stIcon=st=>'<span class="st s'+st+'">'+(st>=3?I(ICO.check):'')+'</span>';
+function vCourse(){const f={all:()=>true,new:q=>qs(q.id).st===0,work:q=>qs(q.id).st===1||qs(q.id).st===2,done:q=>qs(q.id).st===3};const pd=pending();
+  const body=MODS.map(m=>{const it=Q.filter(q=>q.sec===m.sec&&f[courseF](q));if(!it.length)return '';return '<section class="card modsec" id="mod-'+m.sec.replace('.','-')+'"><div class="hd">'+tile(m)+'<div><h2>'+esc(m.t)+'</h2><div class="note">'+esc(m.d)+'</div></div></div><ul class="les">'+it.map(q=>{const s=qs(q.id);return '<li><a href="#'+hid(q.id)+'">'+stIcon(s.st)+'<span class="no">'+q.id+'</span><span>'+esc(q.t)+'<small>'+diffTxt(q.d)+(s.oral!=null?' · оценка '+s.oral+'/15':'')+(pd.includes(q.id)?' · ждёт проверки':'')+(S.redo[q.id]&&S.redo[q.id].due<=today()?' · пора повторить':'')+(content(q.id)?'':' · конспект скоро')+'</small></span><span class="chip c'+s.st+'">'+STN[s.st]+'</span></a></li>'}).join('')+'</ul></section>'}).join('');
+  return '<div class="narrow"><div class="lhead"><h1>Курс</h1><p class="note" style="margin-top:8px">'+Q.length+' '+plural(Q.length,'тема','темы','тем')+' в программах трёх специальностей. Тема готова, когда твой письменный ответ получил 12+ из 15.</p></div><div class="chips" id="cf">'+[['all','Все'],['new','Не начаты'],['work','В работе'],['done','Готовы']].map(([k,l])=>'<button data-f="'+k+'" class="'+(courseF===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+(body||'<div class="card empty"><h2>Здесь пока пусто</h2><p>Смени фильтр.</p></div>')+'</div>'}
 
 /* ---------- QUIZ ---------- */
 let Z=null;
 function mkQuiz(key,items,onFinish){return {key,items:items.map(t=>{const order=shuffle(t.o.map((_,i)=>i));return {...t,o:order.map(i=>t.o[i]),a:order.indexOf(t.a)}}),i:0,picks:[],done:false,onFinish}}
 function quizHtml(z){
   if(z.done){const sc=z.picks.filter((p,i)=>p===z.items[i].a).length,n=z.items.length,ok=sc>=Math.ceil(n*.8);
-    return '<div class="card quiz"><div class="res"><div class="big" style="color:'+(ok?'var(--ok)':'var(--warn)')+'">'+sc+' / '+n+'</div><p>'+(ok?'Сдано! Ошибки, если были, ушли в журнал.':'Нужно 80%. Посмотри ошибки ниже и пересдай через пару дней.')+'</p><button class="btn" id="zAgain">Пройти ещё раз</button></div>'+(sc<n?'<div class="miss"><h3>Ошибки</h3>'+z.items.map((t,i)=>z.picks[i]===t.a?'':'<div><b>'+esc(t.q)+'</b><br>Верно: '+esc(t.o[t.a])+'<br><span class="note">'+esc(t.e)+'</span></div>').join('')+'</div>':'')+'</div>'}
+    return '<div class="card quiz"><div class="res"><div class="big" style="color:'+(ok?'var(--ok)':'var(--warn)')+'">'+sc+' / '+n+'</div><p>'+(ok?'Термины знаешь. Теперь главное — напиши ответ по памяти.':'Повтори конспект и карточки — и ещё раз.')+'</p><div class="row" style="justify-content:center"><button class="btn ghost" id="zAgain">Пройти ещё раз</button>'+(z.key!=='mix'?'<button class="btn" data-lt="answer">Написать ответ</button>':'')+'</div></div>'+(sc<n?'<div class="miss"><h3>Ошибки</h3>'+z.items.map((t,i)=>z.picks[i]===t.a?'':'<div><b>'+esc(t.q)+'</b><br>Верно: '+esc(t.o[t.a])+'<br><span class="note">'+esc(t.e)+'</span></div>').join('')+'</div>':'')+'</div>'}
   const t=z.items[z.i],p=z.picks[z.i],ans=p!=null;
   return '<div class="card quiz"><div class="qtop"><span>'+(z.i+1)+' / '+z.items.length+'</span><div class="pb"><i style="width:'+((z.i+(ans?1:0))/z.items.length*100)+'%"></i></div></div>'+(t.qid&&z.key==='mix'?'<div class="qsrc">Тема '+esc(t.qid)+'</div>':'')+'<p class="qq">'+esc(t.q)+'</p><div class="opts">'+t.o.map((o,j)=>'<button class="optb'+(ans?(j===t.a?' ok':j===p?' bad':''):'')+'" data-o="'+j+'" '+(ans?'disabled':'')+'><kbd>'+'АБВГДЕ'[j]+'</kbd><span>'+esc(o)+'</span></button>').join('')+'</div>'+
   (ans?'<div class="fb '+(p===t.a?'ok':'bad')+'"><b>'+(p===t.a?'Верно':'Неверно')+'</b>'+esc(t.e)+'</div><div class="row" style="margin-top:16px"><button class="btn" id="zNext">'+(z.i+1<z.items.length?'Дальше':'Результат')+'</button></div>':'<p class="note" style="margin-top:14px">Можно отвечать клавишами 1–'+t.o.length+'.</p>')+'</div>'}
 function quizPick(j){const z=Z;if(!z||z.done||z.picks[z.i]!=null)return;const t=z.items[z.i];if(j>=t.o.length)return;z.picks[z.i]=j;if(j!==t.a&&!S.err.some(e=>e.q===t.q)){S.err.unshift({qid:t.qid,q:t.q,right:t.o[t.a],e:t.e,d:today()});S.err=S.err.slice(0,200);save()}render()}
-function quizNext(){const z=Z;if(!z||z.picks[z.i]==null)return;if(z.i+1<z.items.length)z.i++;else{z.done=true;z.onFinish&&z.onFinish(z.picks.filter((p,i)=>p===z.items[i].a).length)}render()}
+function quizNext(){const z=Z;if(!z||z.picks[z.i]==null)return;if(z.i+1<z.items.length)z.i++;else{z.done=true;const sc=z.picks.filter((p,i)=>p===z.items[i].a).length;addXP(sc,'тест');z.onFinish&&z.onFinish(sc)}render()}
 function bindQuiz(again){document.querySelectorAll('.optb').forEach(b=>b.onclick=()=>quizPick(+b.dataset.o));const n=$('#zNext');if(n)n.onclick=quizNext;const a=$('#zAgain');if(a)a.onclick=again}
 document.addEventListener('keydown',e=>{if(!Z||!$('.quiz')||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;if(/^[1-6]$/.test(e.key))quizPick(+e.key-1);else if(e.key==='Enter'&&Z.picks[Z.i]!=null&&!Z.done){e.preventDefault();quizNext()}});
 
@@ -345,70 +424,71 @@ function cardsHtml(list,key){if(!CQ||CQ.key!==key)CQ={key,list:shuffle(list),pos
   if(CQ.pos>=CQ.list.length)return '<div class="card empty"><h2>Готово на сегодня</h2><p>Следующие карточки вернутся, когда придёт время повторить.</p></div>';
   const [id,i]=CQ.list[CQ.pos],x=content(id).cards[i];
   return '<div class="flip" id="flip" tabindex="0" role="button" aria-label="Перевернуть карточку"><div class="in"><div class="f"><small>Тема '+esc(id)+' · осталось '+(CQ.list.length-CQ.pos)+'</small><strong>'+esc(x[0])+'</strong></div><div class="f b"><small>Ответ</small><span>'+esc(x[1])+'</span></div></div></div><div class="cardctl" id="cctl"><button class="btn" id="cFlip">Показать ответ</button></div><p class="note" style="text-align:center;margin-top:12px">Сначала вспомни сам, потом переверни. Пробел — перевернуть.</p>'}
-function bindCards(recompute){const fl=$('#flip');if(!fl)return;
+function bindCards(){const fl=$('#flip');if(!fl)return;
   const flip=()=>{cFlip=!cFlip;fl.classList.toggle('on',cFlip);$('#cctl').innerHTML=cFlip?'<button class="btn ghost" id="cNo">Не помню</button><button class="btn" id="cYes">Помню</button>':'<button class="btn" id="cFlip">Показать ответ</button>';wire()};
-  const grade=ok=>{const [id,i]=CQ.list[CQ.pos],k=cKey(id,i),c=S.cards[k]||{l:0};if(ok){c.l=Math.min(IVL.length,(c.l||0)+1);c.due=addDays(today(),IVL[c.l-1])}else{c.l=0;c.due=today();CQ.list.push([id,i])}S.cards[k]=c;CQ.pos++;save();render()};
+  const grade=ok=>{const [id,i]=CQ.list[CQ.pos],k=cKey(id,i),c=S.cards[k]||{l:0};if(ok){c.l=Math.min(IVL.length,(c.l||0)+1);c.due=addDays(today(),IVL[c.l-1])}else{c.l=0;c.due=today();CQ.list.push([id,i])}S.cards[k]=c;CQ.pos++;save();addXP(1,'карточка');render()};
   const wire=()=>{const f=$('#cFlip'),y=$('#cYes'),n=$('#cNo');if(f)f.onclick=flip;if(y)y.onclick=()=>grade(true);if(n)n.onclick=()=>grade(false)};
   fl.onclick=flip;fl.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();flip()}};wire()}
 
 /* ---------- LESSON ---------- */
-let LT='sum',oral=null;
-function vLesson(id){const q=QM[id],s=qs(id),c=content(id),m=MODM[q.sec];
-  const stp=[['Конспект',s.st>=1,s.st>=1?'прочитан':'прочитай'],['Тест',(s.best??0)>=8,s.best!=null?'лучший '+s.best+'/10':'нужно 8 из 10'],['Устно',(s.oral??0)>=12,s.oral!=null?'оценка '+s.oral+'/15':'нужно 12 из 15'],['Готово',s.st>=3,s.st>=3?'к экзамену':'тест + устно']];
+let LT='sum',peek=false,ansTimer=null,ansT0=null;
+function vLesson(id){const q=QM[id],s=qs(id),c=content(id),m=MODM[q.sec],r=S.redo[id];
+  const stp=[['Изучить',s.st>=1,s.st>=1?'конспект прочитан':'прочитай конспект'],['Ответить письменно',!!S.sent[id],S.sent[id]?'отправлено':'по памяти'],['Оценка 12+',(s.oral??0)>=12,s.oral!=null?'лучшая '+s.oral+'/15':'от Claude'],['Закрепить',!!(r&&r.lvl>=2),r&&r.lvl>=1?'повтор '+fmtD(r.due):'повтор через неделю']];
   let body;
-  if(!c&&LT!=='oral')body='<div class="card empty"><h2>Конспект скоро появится</h2><p>Пока можно потренировать устный ответ по формулировке программы.</p><button class="btn soft" data-lt="oral">Ответить устно</button></div>';
-  else if(LT==='sum')body=sumHtml(c);
-  else if(LT==='test'){if(!Z||Z.key!==id)Z=mkQuiz(id,c.test.map(t=>({...t,qid:id})),sc=>{s.tries++;s.best=Math.max(s.best??0,sc);if(sc>=8){setSt(id,2);if((s.oral??0)>=12)setSt(id,3)}else setSt(id,1);save()});body=quizHtml(Z)}
+  if(!c&&LT!=='answer')body='<div class="card empty"><h2>Конспект скоро появится</h2><p>Пока можно написать ответ по формулировке программы — я проверю и подскажу, чего не хватает.</p><button class="btn" data-lt="answer">Написать ответ</button></div>';
+  else if(LT==='sum')body=sumHtml(c,q);
+  else if(LT==='test'){if(!Z||Z.key!==id)Z=mkQuiz(id,c.test.map(t=>({...t,qid:id})),sc=>{s.tries++;s.best=Math.max(s.best??0,sc);if(sc>=8)once('t'+id,10,'тест сдан');save()});body=quizHtml(Z)}
   else if(LT==='cards')body=cardsHtml(c.cards.map((x,i)=>[id,i]),'l'+id);
-  else body=oralHtml(q);
-  return '<div class="narrow"><div class="lhead"><a class="crumb" href="#course">Курс / '+esc(m.t)+'</a><h1>'+esc(q.t)+'</h1><div class="lmeta"><span class="chip">Тема '+q.id+'</span><span class="chip">'+esc(SPECS[q.spec])+'</span><span class="chip">'+diffTxt(q.d)+'</span><span class="chip c'+s.st+'">'+STN[s.st]+'</span></div><div class="stepper">'+stp.map(x=>'<div class="'+(x[1]?'ok':'')+'"><b>'+x[0]+'</b>'+esc(x[2])+'</div>').join('')+'</div></div>'+
-  '<div class="ltabs" id="lt">'+[['sum','Конспект'],['test','Тест'],['cards','Карточки'],['oral','Устно']].map(([k,l])=>'<button data-lt="'+k+'" class="'+(LT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
-function sumHtml(c){return '<div class="read"><details class="callout alt" style="margin-top:0"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Формулировка из программы</summary><p style="margin:10px 0 0;font-size:16px">'+esc(QM[lastId].full)+'</p></details>'+c.summary.split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+
+  else body=answerHtml(q);
+  return '<div class="narrow"><div class="lhead"><a class="crumb" href="#course">Курс / '+esc(m.t)+'</a><h1>'+esc(q.t)+'</h1><div class="lmeta"><span class="chip">Тема '+q.id+'</span><span class="chip">'+esc(SPECS[q.spec])+'</span><span class="chip">'+diffTxt(q.d)+'</span><span class="chip c'+s.st+'">'+STN[s.st]+'</span>'+(r&&r.due<=today()?'<span class="chip c1">пора ответить заново</span>':'')+'</div><div class="stepper">'+stp.map(x=>'<div class="'+(x[1]?'ok':'')+'"><b>'+x[0]+'</b>'+esc(x[2])+'</div>').join('')+'</div></div>'+
+  '<div class="ltabs" id="lt">'+[['sum','Конспект'],['answer','Ответ'],['test','Тест'],['cards','Карточки']].map(([k,l])=>'<button data-lt="'+k+'" class="'+(LT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
+function sumHtml(c,q){return '<div class="read"><details class="callout alt" style="margin-top:0"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Формулировка из программы</summary><p style="margin:10px 0 0;font-size:16px">'+esc(q.full)+'</p></details>'+c.summary.split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+
   '<div class="callout"><h3>План письменного ответа</h3><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></div><h3>Схема для экзамена</h3><p>'+esc(c.scheme)+'</p><h3>Пример из нефтехимии</h3><p>'+esc(c.example)+'</p>'+
   ((c.pros.length||c.cons.length)?'<div class="two">'+(c.pros.length?'<div class="callout alt"><h3>Достоинства</h3><ul>'+c.pros.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+(c.cons.length?'<div class="callout alt"><h3>Недостатки</h3><ul>'+c.cons.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+'</div>':'')+
-  '<div class="row" style="margin-top:26px"><button class="btn" data-lt="test">Пройти тест '+I(ICO.arrow).replace('<svg','<svg style="width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2"')+'</button><button class="btn ghost" data-lt="cards">Карточки</button></div></div>'}
-function oralHtml(q){const c=content(q.id),s=qs(q.id),r=oral&&oral.id===q.id?oral.ans:'';
-  return '<div class="read"><div class="card"><h2>Ответ как на экзамене</h2><p class="note" style="margin-top:6px">Определение, схема словами, пример, плюсы и минусы. На телефоне удобно надиктовать микрофоном клавиатуры.</p><textarea id="oAns" placeholder="Твой ответ на тему '+esc(q.id)+'">'+esc(r)+'</textarea>'+
-  (c?'<h3>Самопроверка по плану</h3>'+c.plan.map((p,i)=>'<label class="chk"><input type="checkbox"><span>'+esc(p)+'</span></label>').join(''):'')+
-  '<h3>Оценка у Claude</h3><p class="note">Скопируй ответ с заданием для экзаменатора и вставь в чат со мной: я оценю по 15 баллам и задам дополнительные вопросы.</p><div class="row"><button class="btn" id="oCopy">Скопировать для проверки</button></div><p class="note" id="oSt" style="margin-top:8px"></p>'+
-  '<div class="row" style="margin-top:16px"><label for="oScore" style="font-weight:600">Оценка, из 15</label><input type="text" inputmode="numeric" id="oScore" style="max-width:90px" value="'+(s.oral??'')+'"><button class="btn ghost" id="oSave">Сохранить</button></div></div></div>'}
+  '<div class="callout next"><b>Дальше — главное:</b> закрой конспект и напиши ответ по памяти, как на экзамене. Так знания закрепляются в разы сильнее, чем от перечитывания.<div class="row" style="margin-top:12px"><button class="btn" data-lt="answer">'+I(ICO.pen,'width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2')+'Написать ответ</button><button class="btn ghost" data-lt="test">Разминка: тест</button></div></div></div>'}
+function answerHtml(q){const id=q.id,c=content(id),s=qs(id),gs=gradesFor(id),pend=pending().includes(id),dr=draftGet(id);
+  const fb=gs.length?'<div class="card" style="margin-top:16px"><h2>Проверки Claude</h2>'+gs.map((g,k)=>'<div class="grade'+(k?' old':'')+'"><div class="row"><span class="gsc '+(g.score>=12?'ok':g.score>=9?'mid':'bad')+'">'+esc(g.score)+'/15</span><span><b>'+esc(g.verdict||'')+'</b><br><span class="note">'+esc((g.date||'').slice(0,10))+(g.n?' · <a href="https://github.com/'+REPO+'/issues/'+(+g.n)+'" target="_blank" rel="noopener">разбор на GitHub</a>':'')+'</span></span></div>'+(g.good&&g.good.length?'<h3>Хорошо</h3><ul>'+g.good.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.missing&&g.missing.length?'<h3>Не хватило</h3><ul>'+g.missing.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.wrong&&g.wrong.length?'<h3>Ошибки</h3><ul>'+g.wrong.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.follow&&g.follow.length?'<h3>Дополнительные вопросы комиссии</h3><ol>'+g.follow.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'+(k===0?'<button class="btn soft" id="aFollow">Ответить на допвопросы</button>':''):'')+'</div>').join('')+'</div>':'';
+  return '<div class="read"><div class="card"><div class="row" style="justify-content:space-between"><h2>Ответ как на экзамене</h2><button class="btn ghost" id="aTimer" style="min-height:40px;padding:8px 14px">'+I(ICO.wait,'width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2')+'<span id="aClock">20 минут</span></button></div>'+
+  '<p class="note" style="margin-top:6px">Пиши по памяти: определение → схема словами → как работает → пример → плюсы и минусы. На телефоне удобно надиктовать микрофоном клавиатуры. Черновик сохраняется сам.</p>'+
+  (c?'<details class="peek"'+(peek?' open':'')+' id="aPeek"><summary>Подсмотреть план ответа</summary><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></details>':'<p class="note">Вопрос программы: '+esc(q.full)+'</p>')+
+  '<textarea id="aAns" placeholder="Начни с определения…">'+esc(dr)+'</textarea><div class="row" style="justify-content:space-between;margin-top:6px"><span class="note" id="aWords"></span><span class="note">'+(s.oral!=null?'лучшая оценка: '+s.oral+'/15':'')+'</span></div>'+
+  '<div class="row" style="margin-top:14px"><button class="btn ghost" id="aCheck">'+I(ICO.check,'width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4')+'Проверить себя</button><button class="btn" id="aSend">'+I(ICO.send,'width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2')+'Отправить Claude на проверку</button></div><p class="note" id="aSt" style="margin-top:10px">'+(pend?'Ответ отправлен '+esc(new Date(S.sent[id]).toLocaleDateString('ru-RU'))+' и ждёт проверки. Напиши мне «проверь» в чате.':'')+'</p><div id="aRes"></div></div>'+fb+'</div>'}
+function scHtml(r){return '<div class="sc"><div class="row" style="gap:14px">'+(r.pct!=null?'<span class="gsc '+(r.pct>=80?'ok':r.pct>=50?'mid':'bad')+'">'+r.pct+'%</span>':'')+'<span><b>Самопроверка</b><br><span class="note">'+(r.pct!=null?'раскрыто '+r.hit.filter(h=>h[1]).length+' из '+r.hit.length+' ключевых пунктов':'для этой темы пунктов пока нет')+' · '+r.words+' слов</span></span></div>'+(r.hit.length?'<ul class="keys">'+r.hit.map(([l,ok])=>'<li class="'+(ok?'ok':'no')+'">'+esc(l)+'</li>').join('')+'</ul>':'')+(r.tips.length?'<div class="tips">'+r.tips.map(t=>'<p>'+esc(t)+'</p>').join('')+'</div>':'')+'<p class="note">Это быстрая проверка по ключевым словам. Настоящую оценку по 15 баллам ставлю я — отправь ответ на проверку.</p></div>'}
 
 /* ---------- REVIEW ---------- */
 let RT='cards',mixZ=null;
 function vReview(){const pool=[];for(const q of Q){if(qs(q.id).st<1)continue;const c=content(q.id);if(c)c.test.forEach(t=>pool.push({...t,qid:q.id}))}
-  let body;
+  let body;const redo=dueRedo();
   if(RT==='cards')body=cardsHtml(dueCards(),'due');
-  else if(RT==='mix'){if(pool.length<5)body='<div class="card empty"><h2>Пока мало материала</h2><p>Начни одну-две темы, и здесь появятся задания вразброс по всему пройденному.</p></div>';else{if(!mixZ)mixZ=mkQuiz('mix',shuffle(pool).slice(0,15));Z=mixZ;body=quizHtml(Z)}}
+  else if(RT==='redo')body='<div class="card">'+(redo.length?redo.map(id=>'<a class="todo" href="#'+hid(id)+'"><span class="ic">'+I(ICO.redo)+'</span><span><b>'+id+' · '+esc(QM[id].t)+'</b><small>лучшая оценка '+(qs(id).oral??'—')+'/15 — напиши ответ ещё раз по памяти</small></span></a>').join(''):'<div class="empty"><h2>Повторять пока нечего</h2><p>Темы с оценкой Claude возвращаются сюда: ниже 12 — через 2 дня, 12+ — через 7, 14 и 30 дней.</p></div>')+'</div>';
+  else if(RT==='mix'){if(pool.length<5)body='<div class="card empty"><h2>Пока мало материала</h2><p>Начни одну-две темы, и здесь появятся задания вразброс.</p></div>';else{if(!mixZ)mixZ=mkQuiz('mix',shuffle(pool).slice(0,15));Z=mixZ;body=quizHtml(Z)}}
   else body='<div class="card">'+(S.err.length?S.err.map((e,i)=>'<div class="chk" style="cursor:default"><div style="flex:1"><b>'+esc(e.q)+'</b><div>Верно: '+esc(e.right)+'</div><div class="note">'+esc(e.e)+' · тема '+esc(e.qid)+'</div></div><button class="btn ghost" data-er="'+i+'">Разобрался</button></div>').join(''):'<div class="empty"><h2>Ошибок нет</h2><p>Сюда сами попадают ошибки из тестов.</p></div>')+'</div>';
-  return '<div class="narrow"><div class="lhead"><h1>Повторение</h1><p class="note" style="margin-top:8px">Вытаскивать ответ из памяти полезнее, чем перечитывать.</p></div><div class="ltabs" id="rt">'+[['cards','Карточки · '+dueCards().length],['mix','Смешанный тест'],['err','Ошибки · '+S.err.length]].map(([k,l])=>'<button data-rt="'+k+'" class="'+(RT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
+  return '<div class="narrow"><div class="lhead"><h1>Повторение</h1><p class="note" style="margin-top:8px">Ответ по памяти и карточки — самые сильные способы запомнить надолго.</p></div><div class="ltabs" id="rt">'+[['cards','Карточки · '+dueCards().length],['redo','Заново · '+redo.length],['mix','Тест'],['err','Ошибки · '+S.err.length]].map(([k,l])=>'<button data-rt="'+k+'" class="'+(RT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
 
 /* ---------- EXAM ---------- */
 let EX=null,exTimer=null;
 function pickTicket(spec){const items=Q.filter(q=>q.spec===spec);if(spec==='233'){const secs=shuffle(['3.1','3.2','3.3']).slice(0,2);return secs.map(s=>shuffle(items.filter(q=>q.sec===s))[0].id)}return shuffle(items).slice(0,2).map(q=>q.id)}
-function examPrompt(ex){return 'Это билет вступительного экзамена в аспирантуру УГНТУ ('+SPECS[ex.spec]+'), письменный ответ за 40 минут. Оцени билет целиком по 15-балльной шкале строго, как комиссия (9 — минимум), разбери каждый вопрос и задай 3 дополнительных вопроса.\n\n'+ex.qs.map((id,i)=>'Вопрос '+(i+1)+' ('+id+'): «'+QM[id].full+'»\nМой ответ:\n'+(ex.ans[i]||'(нет ответа)')).join('\n\n')}
-function oralPrompt(q,ans){return 'Оцени мой ответ на вопрос вступительного экзамена в аспирантуру УГНТУ ('+SPECS[q.spec]+') по 15-балльной шкале, строго как комиссия (9 — минимум). Скажи, что хорошо, чего не хватило, где ошибки, и задай 3 дополнительных вопроса.\n\nВопрос '+q.id+': «'+q.full+'»\n\nМой ответ:\n'+ans}
-async function copyText(t,el){let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}if(!ok){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(e){}ta.remove()}if(el)el.textContent=ok?'Скопировано. Вставь в чат с Claude, а оценку впиши сюда.':'Не удалось скопировать, выдели текст вручную.';return ok}
-function vExam(){const hist=S.ex.slice(-8).reverse();let h='<div class="narrow"><div class="lhead"><h1>Билет на время</h1><p class="note" style="margin-top:8px">Два вопроса из разных разделов, 40 минут, письменный ответ — как на настоящем экзамене.</p></div>';
-  if(!EX)h+='<div class="card read"><h2>Вытянуть билет</h2><p class="note" style="margin-top:6px">После ответа скопируй билет и вставь в чат с Claude — я оценю по 15-балльной шкале и задам допвопросы.</p><div class="row" style="margin-top:14px"><select id="exSpec"><option value="233">2.3.3 Автоматизация ТП</option><option value="2211">2.2.11 ИИУС</option></select><button class="btn" id="exStart">Вытянуть билет</button></div></div>';
-  else h+='<div class="card read"><div class="row" style="justify-content:space-between"><span class="timer" id="exClock">40:00</span><button class="btn ghost" id="exDrop">Отменить</button></div>'+EX.qs.map((id,i)=>'<h3>'+(i+1)+'. '+esc(QM[id].t)+' <span class="chip">'+id+'</span></h3><p class="note">'+esc(QM[id].full)+'</p><textarea id="ex'+i+'">'+esc(EX.ans[i]||'')+'</textarea>').join('')+'<div class="row" style="margin-top:16px"><button class="btn" id="exCopy">Скопировать для проверки</button></div><p class="note" id="exSt" style="margin-top:8px"></p><div class="row" style="margin-top:14px"><label for="exScore" style="font-weight:600">Оценка, из 15</label><input type="text" inputmode="numeric" id="exScore" style="max-width:90px"><button class="btn ghost" id="exSave">Сохранить в историю</button></div></div>';
+function vExam(){const hist=S.ex.slice(-8).reverse();let h='<div class="narrow"><div class="lhead"><h1>Билет на время</h1><p class="note" style="margin-top:8px">Два вопроса из разных разделов, 40 минут, письменный ответ — как на настоящем экзамене. Потом отправляешь мне, я ставлю оценку по 15 баллам.</p></div>';
+  if(!EX)h+='<div class="card read"><h2>Вытянуть билет</h2><div class="row" style="margin-top:14px"><select id="exSpec"><option value="233">2.3.3 Автоматизация ТП</option><option value="2211">2.2.11 ИИУС</option></select><button class="btn" id="exStart">Вытянуть билет</button></div></div>';
+  else h+='<div class="card read"><div class="row" style="justify-content:space-between"><span class="timer" id="exClock">40:00</span><button class="btn ghost" id="exDrop">Отменить</button></div>'+EX.qs.map((id,i)=>'<h3>'+(i+1)+'. '+esc(QM[id].t)+' <span class="chip">'+id+'</span></h3><p class="note">'+esc(QM[id].full)+'</p><textarea id="ex'+i+'">'+esc(EX.ans[i]||'')+'</textarea>').join('')+'<div class="row" style="margin-top:16px"><button class="btn" id="exSend">'+I(ICO.send,'width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2')+'Сдать билет Claude</button></div><p class="note" id="exSt" style="margin-top:8px"></p></div>';
   if(hist.length)h+='<div class="card read" style="margin-top:16px"><h2 style="margin-bottom:8px">История</h2>'+hist.map(e=>'<div class="hist"><b>'+esc(e.score)+'/15</b><div><div class="pb"><i style="width:'+(Math.max(0,Math.min(15,+e.score||0))/15*100)+'%"></i></div><div class="note">'+esc(fmtD(e.d))+' · '+esc((e.qs||[]).join(', '))+'</div></div></div>').join('')+'</div>';
   return h+'</div>'}
 
 /* ---------- EXTRA ---------- */
 function vExtra(){return '<div class="narrow"><div class="lhead"><h1>Дополнительные баллы</h1><p class="note" style="margin-top:8px">В УГНТУ их считают, только если за экзамен у поступающих поровну. При двух претендентах на место так бывает, поэтому их стоит набрать.</p></div><div class="card read">'+EXTRA.map(([k,t,p,d])=>'<label class="chk"><input type="checkbox" data-x="'+k+'" '+(S.extra[k]?'checked':'')+'><div><b>'+esc(t)+'</b><div class="note">'+esc(d)+'</div></div><span class="pts">'+(p==='—'?'':'+'+p)+'</span></label>').join('')+'<p class="note" style="margin-top:14px">По <a href="https://pk.rusoil.net/page/individualnye-dostizheniya-postupayushchego-v-aspiranturu">правилам 2026 года</a>. Суммируются ли две статьи одного вида — уточнить в приёмной комиссии: pkugntu@mail.ru, 8 800 55-14-528.</p></div>'+
-  '<div class="card read" style="margin-top:16px"><h2>Перенос прогресса</h2><p class="note" style="margin-top:6px">Прогресс хранится в браузере. Чтобы перенести его на телефон или другой компьютер, скопируй код здесь и вставь там.</p><div class="row"><button class="btn" id="dCopy">Скопировать код</button></div><p class="note" id="dSt" style="margin-top:8px"></p><textarea id="dIn" style="min-height:90px" placeholder="Вставь код прогресса с другого устройства"></textarea><div class="row" style="margin-top:10px"><button class="btn ghost" id="dLoad">Загрузить прогресс</button></div></div></div>'}
+  '<div class="card read" style="margin-top:16px"><h2>Перенос прогресса</h2><p class="note" style="margin-top:6px">Прогресс хранится в браузере. Оценки Claude подтянутся сами на любом устройстве, а XP, карточки и черновики переносятся кодом.</p><div class="row"><button class="btn" id="dCopy">Скопировать код</button></div><p class="note" id="dSt" style="margin-top:8px"></p><textarea id="dIn" style="min-height:90px" placeholder="Вставь код прогресса с другого устройства"></textarea><div class="row" style="margin-top:10px"><button class="btn ghost" id="dLoad">Загрузить прогресс</button></div></div></div>'}
 
 /* ---------- ROUTER ---------- */
 let lastR='',lastId=null;
 function route(){let h=location.hash.slice(1)||'home';if(h==='bank')h='course';if(h==='cards'){RT='cards';h='review'}if(h==='mix'){RT='mix';h='review'}if(h==='errors'){RT='err';h='review'}return h}
 function render(){const r=route();let id=r.startsWith('q-')?fromHid(r):null;
-  if(location.hash.slice(1)!==lastR){if(id!==lastId){LT='sum';Z=null;CQ=null}if(r==='review'){Z=null;CQ=null}lastR=location.hash.slice(1)}
+  if(location.hash.slice(1)!==lastR){if(id!==lastId){LT='sum';Z=null;CQ=null;peek=false;clearInterval(ansTimer);ansT0=null}if(r==='review'){Z=null;CQ=null}lastR=location.hash.slice(1)}
   lastId=id;
   const sec=id?'course':(['home','course','review','exam','extra'].includes(r)?r:'home');
   document.querySelectorAll('#nav a,#bnav a').forEach(a=>a.classList.toggle('on',a.dataset.k===sec));
-  const left=Math.max(0,daysTo('2027-06-01'));$('#days').innerHTML='<b>'+left+'</b> '+plural(left,'день','дня','дней')+' до 1 июня';
+  hdr();
   const v=$('#view');
-  if(id){if(LT==='sum'&&content(id))setSt(id,1);v.innerHTML=vLesson(id)}
+  if(id){if(LT==='sum'&&content(id)){setSt(id,1);once('r'+id,10,'конспект прочитан')}v.innerHTML=vLesson(id)}
   else if(r==='course')v.innerHTML=vCourse();
   else if(r==='review')v.innerHTML=vReview();
   else if(r==='exam')v.innerHTML=vExam();
@@ -420,23 +500,34 @@ function bind(r,id){
   document.querySelectorAll('.mod[data-mod]').forEach(a=>a.onclick=e=>{e.preventDefault();const sid='mod-'+a.dataset.mod.replace('.','-');courseF='all';location.hash='course';setTimeout(()=>{const el=document.getElementById(sid);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})},30)});
   const cf=$('#cf');if(cf)cf.onclick=e=>{const b=e.target.closest('button');if(b){courseF=b.dataset.f;render()}};
   const rt=$('#rt');if(rt)rt.onclick=e=>{const b=e.target.closest('button');if(b){RT=b.dataset.rt;Z=null;CQ=null;if(RT==='mix')mixZ=null;render()}};
-  if(id){const q=QM[id],s=qs(id);
+  if(id){const q=QM[id];
     if(LT==='test')bindQuiz(()=>{Z=null;render()});
     if(LT==='cards')bindCards();
-    if(LT==='oral'){const t=$('#oAns');t.oninput=()=>{oral={id,ans:t.value}};
-      $('#oCopy').onclick=()=>{const a=t.value.trim();if(a.length<40){$('#oSt').textContent='Напиши хотя бы несколько предложений.';return}copyText(oralPrompt(q,a),$('#oSt'))};
-      $('#oSave').onclick=()=>{const v=parseInt($('#oScore').value,10);if(!(v>=0&&v<=15)){$('#oSt').textContent='Введи число от 0 до 15.';return}s.oral=Math.max(s.oral??0,v);setSt(id,1);if(v>=12&&s.st>=2)setSt(id,3);save();render()}}}
+    if(LT==='answer'){const t=$('#aAns'),wc=()=>{const n=(t.value.match(/[А-Яа-яЁёA-Za-z0-9-]+/g)||[]).length;$('#aWords').textContent=n+' '+plural(n,'слово','слова','слов')};wc();
+      t.oninput=()=>{draftSet(id,t.value);wc()};
+      const pk=$('#aPeek');if(pk)pk.ontoggle=()=>{peek=pk.open};
+      const tick=()=>{const c=$('#aClock');if(!c||!ansT0){clearInterval(ansTimer);return}const left=Math.max(0,1200-Math.floor((Date.now()-ansT0)/1000));c.textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');c.style.color=left<120?'var(--bad)':''};
+      if(ansT0){tick();clearInterval(ansTimer);ansTimer=setInterval(tick,1000)}
+      $('#aTimer').onclick=()=>{if(ansT0){ansT0=null;clearInterval(ansTimer);$('#aClock').textContent='20 минут';$('#aClock').style.color=''}else{ansT0=Date.now();tick();ansTimer=setInterval(tick,1000)}};
+      $('#aCheck').onclick=()=>{const v=t.value.trim();if(v.length<20){$('#aSt').textContent='Сначала напиши ответ.';return}$('#aRes').innerHTML=scHtml(selfCheck(id,v));once('sc'+id+today(),5,'самопроверка')};
+      $('#aSend').onclick=()=>{const v=t.value.trim();if(v.length<80){$('#aSt').textContent='Ответ слишком короткий для проверки — напиши хотя бы несколько абзацев.';return}const sc=selfCheck(id,v),mins=ansT0?Math.round((Date.now()-ansT0)/60000):null;
+        submitIssue('[ответ] '+id+' '+q.t,{v:1,kind:'answer',qid:id,t:Date.now()},'**Тема '+id+':** '+q.full+'\n\n**Условия:** '+(peek?'подсматривал в план':'по памяти')+(mins!=null?', '+mins+' мин':'')+(sc.pct!=null?' · самопроверка '+sc.pct+'%':'')+' · '+sc.words+' слов\n\n### Мой ответ\n\n'+v,$('#aSt'));
+        S.sent[id]=Date.now();setSt(id,2);save();once('send'+id+today(),15,'ответ отправлен')};
+      const af=$('#aFollow');if(af)af.onclick=()=>{const g=gradesFor(id)[0];t.value=(t.value?t.value+'\n\n':'')+'Ответы на дополнительные вопросы:\n'+g.follow.map((x,i)=>(i+1)+'. '+x+'\n— ').join('\n');draftSet(id,t.value);wc();t.focus()}}}
   if(r==='review'){if(RT==='cards')bindCards();if(RT==='mix')bindQuiz(()=>{mixZ=null;render()});document.querySelectorAll('[data-er]').forEach(b=>b.onclick=()=>{S.err.splice(+b.dataset.er,1);save();render()})}
   if(r==='exam'){const st=$('#exStart');if(st)st.onclick=()=>{EX={spec:$('#exSpec').value,qs:pickTicket($('#exSpec').value),ans:['',''],t0:Date.now()};render()};
     const dr=$('#exDrop');if(dr)dr.onclick=()=>{EX=null;render()};
     if(EX){EX.qs.forEach((_,i)=>{const t=$('#ex'+i);t.oninput=()=>{EX.ans[i]=t.value}});clearInterval(exTimer);const tick=()=>{const c=$('#exClock');if(!c){clearInterval(exTimer);return}const left=Math.max(0,2400-Math.floor((Date.now()-EX.t0)/1000));c.textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');c.style.color=left<300?'var(--bad)':''};tick();exTimer=setInterval(tick,1000);
-      $('#exCopy').onclick=()=>copyText(examPrompt(EX),$('#exSt'));
-      $('#exSave').onclick=()=>{const v=parseInt($('#exScore').value,10);if(!(v>=0&&v<=15)){$('#exSt').textContent='Введи число от 0 до 15.';return}S.ex.push({d:today(),spec:EX.spec,qs:EX.qs,score:v});S.ex=S.ex.slice(-60);save();EX=null;clearInterval(exTimer);render()}}}
+      $('#exSend').onclick=()=>{if(EX.ans.join('').trim().length<80){$('#exSt').textContent='Ответ слишком короткий для проверки.';return}const mins=Math.round((Date.now()-EX.t0)/60000);
+        submitIssue('[билет] '+EX.qs.join(' + '),{v:1,kind:'exam',spec:EX.spec,qs:EX.qs,t:Date.now()},'**Билет ('+SPECS[EX.spec]+'), '+mins+' мин из 40**\n\n'+EX.qs.map((qid,i)=>'### Вопрос '+(i+1)+' ('+qid+')\n'+QM[qid].full+'\n\n**Ответ:**\n\n'+(EX.ans[i]||'(нет ответа)')).join('\n\n'),$('#exSt'));
+        once('exam'+today(),20,'билет сдан');EX=null;clearInterval(exTimer);setTimeout(render,400)}}}
   if(r==='extra'){document.querySelectorAll('[data-x]').forEach(c=>c.onchange=()=>{S.extra[c.dataset.x]=c.checked;save()});
-    $('#dCopy').onclick=async()=>{await copyText(btoa(unescape(encodeURIComponent(JSON.stringify(S)))),null);$('#dSt').textContent='Код скопирован. Открой сайт на другом устройстве и вставь его в поле ниже.'};
+    $('#dCopy').onclick=async()=>{await copyText(btoa(unescape(encodeURIComponent(JSON.stringify(S)))));$('#dSt').textContent='Код скопирован. Открой сайт на другом устройстве и вставь его в поле ниже.'};
     $('#dLoad').onclick=()=>{try{S=norm(JSON.parse(decodeURIComponent(escape(atob($('#dIn').value.trim())))));save();$('#dSt').textContent='Прогресс загружен.';render()}catch(e){$('#dSt').textContent='Код не подошёл. Скопируй его ещё раз целиком.'}}}}
 window.addEventListener('hashchange',()=>{render();if(!location.hash.startsWith('#course'))window.scrollTo({top:0})});
-render();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadGrades()});
+for(const k in BUILTIN)BUILTIN[k]=normC(BUILTIN[k]);
+render();loadGrades();
 }
 </script>
 </body>

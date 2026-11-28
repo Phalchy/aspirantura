@@ -121,8 +121,8 @@ details summary{cursor:pointer;color:var(--acc);min-height:32px;font-weight:500}
 .pts{font:700 15px Manrope,sans-serif;white-space:nowrap;color:var(--acc)}
 .back{display:inline-flex;align-items:center;gap:6px;color:var(--mut);text-decoration:none;font-size:14px}
 @media(max-width:980px){.grid2{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.side{position:fixed;z-index:5;top:auto;bottom:0;left:0;right:0;height:auto;flex-direction:row;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));border-right:0;border-top:1px solid var(--line);overflow-x:auto}.brand,.side .foot{display:none}.nav a.l{flex-direction:column;gap:3px;font-size:12px;padding:7px 8px;min-width:64px;flex:1 0 auto}.nav a.l.on{background:transparent}.main{padding-top:20px}}
-@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.ring{width:120px;height:120px}.ring .num{font-size:32px}.fig{height:450px}.qi{grid-template-columns:3.4em minmax(0,1fr)}.qi .chip{grid-column:2;justify-self:start}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.card,.panel{padding:18px;border-radius:16px}.score{font-size:42px}}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.side{position:fixed;z-index:5;top:auto;bottom:0;left:0;right:0;height:auto;flex-direction:row;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));border-right:0;border-top:1px solid var(--line);overflow-x:auto}.brand,.side .foot{display:none}.nav a.l{flex-direction:column;gap:3px;font-size:11px;padding:7px 2px;min-width:0;flex:1 1 0;min-height:52px}.nav a.l.on{background:transparent}.main{padding-top:20px}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.ring{width:120px;height:120px}.ring .num{font-size:32px}.fig{height:450px}.qi{grid-template-columns:3.4em minmax(0,1fr)}.qi .chip{grid-column:2;justify-self:start}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}.tabs button{padding:9px 4px;font-size:14px}.main{padding-inline:12px}.card,.panel{padding:18px;border-radius:16px}.score{font-size:42px}}
 @media(prefers-reduced-motion:no-preference){.bub circle{transition:fill .4s,stroke-width .15s}.pbar .t i{transition:width .6s}}
 </style>
 </head>
@@ -280,7 +280,7 @@ function vQ(id){
   else if(qTab==='test')body=testHtml(id,c);
   else if(qTab==='cards')body=cardsHtml(c.cards.map((x,i)=>[id,i]));
   else if(qTab==='oral')body=oralHtml(q);
-  const stp=[['Конспект',s.st>=1,'прочитан'],['Тест',(s.best??0)>=8,s.best!=null?'лучший '+s.best+'/10':'нужно 8/10'],['Устно',(s.oral??0)>=12,s.oral!=null?'оценка '+s.oral+'/15':'нужно 12/15'],['Готов',s.st>=3,'к экзамену']];
+  const stp=[['Конспект',s.st>=1,s.st>=1?'прочитан':'прочитай'],['Тест',(s.best??0)>=8,s.best!=null?'лучший '+s.best+'/10':'нужно 8/10'],['Устно',(s.oral??0)>=12,s.oral!=null?'оценка '+s.oral+'/15':'нужно 12/15'],['Готов',s.st>=3,'к экзамену']];
   return '<div class="panel"><div class="row"><a class="back" href="#bank">← Все вопросы</a><span class="chip c'+s.st+'" style="margin-left:auto">'+STN[s.st]+'</span></div><h1 style="margin-top:14px;font-size:clamp(24px,3vw,32px)">'+q.id+' · '+esc(q.t)+'</h1><p class="note" style="margin-top:8px">'+esc(SPECS[q.spec])+' · '+diffTxt(q.d)+'</p><div class="steps">'+stp.map(x=>'<div class="step'+(x[1]?' ok':'')+'"><b>'+x[0]+'</b>'+esc(x[2])+'</div>').join('')+'</div><details><summary>Формулировка из программы</summary><p>'+esc(q.full)+'</p></details><div class="tabs" id="qt">'+tabs.map(([k,l])=>'<button data-t="'+k+'" class="'+(qTab===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
 function sumHtml(c){const ps=c.summary.split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('');
   return '<div class="prose">'+ps+'<div class="callout"><h3>План письменного ответа</h3><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></div><h3>Схема для экзамена</h3><p>'+esc(c.scheme)+'</p><h3>Пример</h3><p>'+esc(c.example)+'</p>'+(c.pros.length?'<h3>Достоинства</h3><ul>'+c.pros.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>':'')+(c.cons.length?'<h3>Недостатки</h3><ul>'+c.cons.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>':'')+'</div><div class="row" style="margin-top:22px"><button class="btn" data-go="test">Пройти тест</button><button class="btn ghost" data-go="oral">Ответить устно</button></div>'}
@@ -348,7 +348,7 @@ function render(){
   document.querySelectorAll('#nav a.l').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(r.startsWith('q-')?'bank':r)));
   const v=$('#view');let id;
   if(r==='bank')v.innerHTML=vBank();
-  else if(r.startsWith('q-')&&(id=fromHid(r))){v.innerHTML=vQ(id);if(qTab==='sum'&&content(id))setSt(id,1)}
+  else if(r.startsWith('q-')&&(id=fromHid(r))){if(qTab==='sum'&&content(id))setSt(id,1);v.innerHTML=vQ(id)}
   else if(r==='cards')v.innerHTML='<div class="panel"><h2>Карточки на сегодня</h2>'+cardsHtml(dueCards())+'</div>';
   else if(r==='mix')v.innerHTML=vMix();
   else if(r==='exam')v.innerHTML=vExam();

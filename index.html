@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#4353ff">
+<meta name="theme-color" content="#1a66e8">
 <title>Пульт подготовки 2.3.3</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
    COLOUR light paper / deep night ground, white cards, vivid blue accent, module tiles in their own hues; amber/blue/green statuses
    TYPE Onest for everything (made for Cyrillic), weights 500–800
    LAYOUT top bar + centred 1200px; home = main column (hero, modules) + aside (countdown, today, plan); phone = one column + bottom tabs */
-:root{color-scheme:light dark;--bg:light-dark(#f3f4f8,#181c26);--card:light-dark(#ffffff,#222836);--ink:light-dark(#10131c,#f1f3f8);--mut:light-dark(#687086,#a9b1c4);--line:light-dark(#e6e8ef,#343c50);--acc:light-dark(#4353ff,#8a96ff);--accs:light-dark(#eef0ff,#2a3253);--ok:#12b76a;--oks:light-dark(#e7f8ef,#173a2b);--warn:#f79009;--warns:light-dark(#fff4e5,#3d2d15);--bad:light-dark(#e5372b,#ff8a80);--bads:light-dark(#fdecea,#432222);--onacc:light-dark(#fff,#0b0d12);--sh:light-dark(0 1px 2px rgba(16,19,40,.05),0 1px 2px rgba(0,0,0,.4))}
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f8,#181c26);--card:light-dark(#ffffff,#222836);--ink:light-dark(#10131c,#f1f3f8);--mut:light-dark(#687086,#a9b1c4);--line:light-dark(#e6e8ef,#343c50);--acc:light-dark(#1a66e8,#6ea8ff);--accs:light-dark(#e9f1fe,#1f2e49);--ok:#12b76a;--oks:light-dark(#e7f8ef,#173a2b);--warn:#f79009;--warns:light-dark(#fff4e5,#3d2d15);--bad:light-dark(#e5372b,#ff8a80);--bads:light-dark(#fdecea,#432222);--onacc:light-dark(#fff,#0b0d12);--sh:light-dark(0 1px 2px rgba(16,19,40,.05),0 1px 2px rgba(0,0,0,.4))}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,7 +30,7 @@ button{font-family:inherit}
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topin{max-width:1200px;margin:0 auto;padding:12px max(16px,3vw);display:flex;align-items:center;gap:20px}
 .logo{display:flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:800;font-size:17px;letter-spacing:-.02em;margin-right:auto}
-.logo i{width:34px;height:34px;border-radius:10px;background:#3d4ef5;display:grid;place-items:center}
+.logo i{width:34px;height:34px;border-radius:10px;background:#1a66e8;display:grid;place-items:center}
 .logo i svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round}
 .tabsnav{display:flex;gap:4px}
 .tabsnav a{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;min-height:42px}
@@ -43,12 +43,12 @@ button{font-family:inherit}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--sh)}
 .homegrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
 .aside{display:grid;gap:16px;position:sticky;top:84px}
-.hero{position:relative;overflow:hidden;border-radius:24px;padding:28px;background:#3d4ef5;color:#fff;margin-bottom:22px}
+.hero{position:relative;overflow:hidden;border-radius:24px;padding:28px;background:#1a66e8;color:#fff;margin-bottom:22px}
 .hero h1{color:#fff;max-width:20ch}
 .hero p{color:rgba(255,255,255,.85);margin:10px 0 20px;max-width:46ch}
 .hero .deco{position:absolute;right:-10px;bottom:-6px;width:min(46%,380px);height:auto;opacity:.95;pointer-events:none}
 .hero .go{display:inline-flex;align-items:center;gap:14px;background:#fff;color:#10131c;text-decoration:none;border-radius:16px;padding:12px 18px 12px 12px;font-weight:700;position:relative;max-width:100%}
-.hero .go i{width:40px;height:40px;border-radius:12px;background:#3d4ef5;color:#fff;display:grid;place-items:center;font-style:normal;flex:none}
+.hero .go i{width:40px;height:40px;border-radius:12px;background:#1a66e8;color:#fff;display:grid;place-items:center;font-style:normal;flex:none}
 .hero .go small{display:block;color:#687086;font-weight:500;font-size:13px}
 .hero .go span{min-width:0}
 .sech{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:6px 0 14px}
@@ -118,7 +118,7 @@ button{font-family:inherit}
 .les .st.s1{border-color:var(--warn);background:var(--warns)}.les .st.s2{border-color:var(--acc);background:var(--acc)}.les .st.s3{border-color:var(--ok);background:var(--ok)}
 .les .no{font-weight:700;color:var(--mut);font-size:14px;white-space:nowrap}
 .les small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
-.lhead{margin-bottom:18px}.narrow{max-width:860px;margin:0 auto}
+.lhead{margin-bottom:18px}.narrow{max-width:800px;margin:0 auto}
 .crumb{color:var(--mut);font-size:14px;text-decoration:none;display:inline-block;margin-bottom:12px}
 .lmeta{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:20px}
@@ -129,7 +129,7 @@ button{font-family:inherit}
 .ltabs{display:flex;gap:4px;padding:5px;background:var(--card);border:1px solid var(--line);border-radius:16px;margin:18px 0 22px;width:fit-content;max-width:100%}
 .ltabs button{font:600 15px Onest,sans-serif;border:0;background:transparent;color:var(--mut);border-radius:12px;padding:10px 18px;min-height:42px;cursor:pointer}
 .ltabs button.on{background:var(--acc);color:var(--onacc)}
-.read{max-width:740px}
+.read{max-width:none}
 .read p{font-size:17.5px;line-height:1.75}
 .read ol,.read ul{font-size:17px;line-height:1.7;padding-left:1.3em}
 .read li{margin:6px 0}
@@ -297,6 +297,25 @@ select{width:auto;min-height:48px}
 .ckq summary{cursor:pointer;color:var(--acc);font-weight:600;margin-top:8px;min-height:30px}
 .ckq details p{margin:8px 0 0;font-size:16px}
 @media(max-width:640px){.fig2{position:relative}.fig2::before{content:'Листай схему вбок →';position:sticky;left:0;display:block;font-size:12px;color:var(--mut);margin-bottom:8px}.thm{width:38px;height:38px}.step2{padding:16px}.step2 h3{font-size:18px}.tldr{padding:16px}}
+.lz{position:relative;border-radius:18px;padding:18px 20px 16px;margin:18px 0;border:1px solid var(--line);background:var(--card)}
+.lz .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.02em;padding:3px 10px;border-radius:99px;margin-bottom:8px;background:var(--bg);color:var(--mut)}
+.lz p{font-size:17px;line-height:1.7;margin:0 0 8px}
+.lz.intro{background:var(--accs);border-color:transparent}.lz.intro .tag{background:var(--card);color:var(--acc)}
+.lz.analogy{border-left:5px solid #f5a524}.lz.analogy .tag{background:var(--warns);color:light-dark(#9a5b00,#ffc35c)}
+.lz.example{border-left:5px solid var(--ok)}.lz.example .tag{background:var(--oks);color:light-dark(#067647,#4ade94)}
+.lz.mnemo{background:light-dark(#fff8e6,#2f2814);border-color:transparent}.lz.mnemo .tag{background:light-dark(#ffe9b0,#4a3b14);color:light-dark(#8a5a00,#ffd27a)}
+.lz.check{border:2px dashed color-mix(in srgb,var(--acc) 45%,var(--line))}.lz.check .tag{background:var(--accs);color:var(--acc)}
+.lz.check.done{border-style:solid;border-color:color-mix(in srgb,var(--ok) 55%,var(--line))}.lz.check.done .tag{background:var(--oks);color:light-dark(#067647,#4ade94)}
+.lz.check summary,.lz.model summary{cursor:pointer;color:var(--acc);font-weight:700;margin-top:10px;min-height:32px}
+.lz.check details p{margin-top:8px}
+.lz.model{border:2px solid var(--acc)}.lz.model .tag{background:var(--acc);color:var(--onacc)}
+.paper{margin-top:12px;padding:20px 22px;border-radius:12px;background:light-dark(#fffdf7,#1b202b);border:1px solid var(--line);font-family:Georgia,"Times New Roman",serif}
+.paper p{font-size:17px;line-height:1.75}
+.lh{font-size:22px;margin:30px 0 10px}
+.read>p,.read .lh+p{font-size:17.5px;line-height:1.75}
+.ll{padding-left:1.2em;margin:6px 0 12px}.ll li{font-size:17px;line-height:1.7;margin:7px 0}
+.read b{font-weight:700}
+@media(max-width:640px){.lz{padding:16px}.lh{font-size:20px}.paper{padding:16px}}
 </style>
 </head>
 <body>
@@ -351,7 +370,7 @@ const hid=id=>'q-'+id.replace(/\./g,'-');
 const fromHid=h=>{const s=h.slice(2).replace(/-/g,'.');return QM[s]?s:null};
 
 const BUILTIN=window.CONTENT||{};
-const normC=c=>{if(!c)return null;const o={summary:String(c.summary||''),plan:(c.plan||[]).map(String),scheme:String(c.scheme||''),example:String(c.example||''),pros:(c.pros||[]).map(String),cons:(c.cons||[]).map(String),cards:(c.cards||[]).map(x=>Array.isArray(x)?[String(x[0]),String(x[1])]:[String(x.f||''),String(x.b||'')]).filter(x=>x[0]&&x[1]),test:(c.test||[]).map(x=>Array.isArray(x)?{q:String(x[0]),o:x[1].map(String),a:+x[2],e:String(x[3]||'')}:{q:String(x.q||''),o:(x.o||[]).map(String),a:+x.a,e:String(x.e||'')}).filter(t=>t.q&&t.o.length>=2&&Number.isInteger(t.a)&&t.a>=0&&t.a<t.o.length),follow:(c.follow||[]).map(String),keys:(c.keys||[]).filter(k=>Array.isArray(k)&&k.length===2).map(k=>[String(k[0]),String(k[1])]),tldr:(c.tldr||[]).map(String),cap:String(c.cap||''),svg:typeof c.svg==='string'?c.svg:'',steps:(c.steps||[]).map(x=>({h:String(x.h||''),t:String(x.t||''),list:(x.list||[]).map(String),check:Array.isArray(x.check)?[String(x.check[0]),String(x.check[1])]:null}))};return o.summary&&o.test.length>=5?o:null};
+const normC=c=>{if(!c)return null;const o={summary:String(c.summary||''),plan:(c.plan||[]).map(String),scheme:String(c.scheme||''),example:String(c.example||''),pros:(c.pros||[]).map(String),cons:(c.cons||[]).map(String),cards:(c.cards||[]).map(x=>Array.isArray(x)?[String(x[0]),String(x[1])]:[String(x.f||''),String(x.b||'')]).filter(x=>x[0]&&x[1]),test:(c.test||[]).map(x=>Array.isArray(x)?{q:String(x[0]),o:x[1].map(String),a:+x[2],e:String(x[3]||'')}:{q:String(x.q||''),o:(x.o||[]).map(String),a:+x.a,e:String(x.e||'')}).filter(t=>t.q&&t.o.length>=2&&Number.isInteger(t.a)&&t.a>=0&&t.a<t.o.length),follow:(c.follow||[]).map(String),keys:(c.keys||[]).filter(k=>Array.isArray(k)&&k.length===2).map(k=>[String(k[0]),String(k[1])]),tldr:(c.tldr||[]).map(String),cap:String(c.cap||''),svg:typeof c.svg==='string'?c.svg:'',steps:(c.steps||[]).map(x=>({h:String(x.h||''),t:String(x.t||''),list:(x.list||[]).map(String),check:Array.isArray(x.check)?[String(x.check[0]),String(x.check[1])]:null})),lesson:(c.lesson||[]).filter(b=>b&&b.type).map(b=>({type:String(b.type),h:String(b.h||''),t:String(b.t||''),list:(b.list||[]).map(String),q:String(b.q||''),a:String(b.a||''),ref:String(b.ref||''),svg:typeof b.svg==='string'?b.svg:'',cap:String(b.cap||'')}))};return o.summary&&o.test.length>=5?o:null};
 for(const k in BUILTIN)BUILTIN[k]=normC(BUILTIN[k]);
 
 const EXTRA=[
@@ -397,10 +416,10 @@ function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor
 const I=(p,st)=>'<svg viewBox="0 0 24 24" aria-hidden="true"'+(st?' style="'+st+'"':'')+'>'+p+'</svg>';
 const ICO={mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',course:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6"/>',review:'<rect x="3" y="6" width="14" height="14" rx="3"/><path d="M8 3h11a2 2 0 0 1 2 2v11"/>',exam:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/>',extra:'<path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/>',check:'<path d="M5 12l5 5 9-10"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',mix:'<path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>',pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',redo:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',wait:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>',flame:'<path d="M12 22c4.4 0 7-3 7-7 0-4-3-6-4-10-1.5 2-2 3.5-2 5-1.5-1-2.5-3-2.5-5C7 7.5 5 11 5 15c0 4 2.6 7 7 7z"/>',send:'<path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/>'};
 const MODS=[
- {sec:'3.1',t:'АСУТП',d:'Системы управления, режимы, многосвязные системы',c:['#4353ff','light-dark(#eef0ff,#1a2036)'],i:'<path d="M5 18a8 8 0 1 1 14 0"/><path d="M12 14l4-5"/><circle cx="12" cy="14" r="1.5"/>'},
+ {sec:'3.1',t:'АСУТП',d:'Системы управления, режимы, многосвязные системы',c:['#1a66e8','light-dark(#e9f1fe,#1f2e49)'],i:'<path d="M5 18a8 8 0 1 1 14 0"/><path d="M12 14l4-5"/><circle cx="12" cy="14" r="1.5"/>'},
  {sec:'3.2',t:'Построение АСР',d:'Расход, давление, уровень, температура, безопасность',c:['#0e9384','light-dark(#e6f6f4,#0f2826)'],i:'<path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/>'},
  {sec:'3.3',t:'Проектирование АС',d:'SCADA, ПЛК, ERP, взрывозащита, диагностика',c:['#e04f16','light-dark(#fef0ea,#2e1a12)'],i:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M8 9l-2 2 2 2M16 9l2 2-2 2"/>'},
- {sec:'B',t:'2.2.11 · ИИУС',d:'Запасная специальность: измерения и ИИУС',c:['#7a5af8','light-dark(#f2efff,#211b38)'],i:'<path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/>'},
+ {sec:'B',t:'2.2.11 · ИИУС',d:'Запасная специальность: измерения и ИИУС',c:['#d6336c','light-dark(#fdecf2,#3a1a26)'],i:'<path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/>'},
  {sec:'M',t:'1.2.2 · Мат. моделирование',d:'По желанию, только платное',c:['#667085','light-dark(#f0f1f4,#1c202a)'],i:'<path d="M18 5H7l6 7-6 7h11"/>'}];
 const MODM=Object.fromEntries(MODS.map(m=>[m.sec,m]));
 const tile=m=>'<span class="tile" style="background:'+m.c[1]+'"><svg viewBox="0 0 24 24" style="stroke:'+m.c[0]+'">'+m.i+'</svg></span>';
@@ -554,16 +573,29 @@ function vLesson(id){const q=QM[id],s=qs(id),c=content(id),m=MODM[q.sec],r=S.red
   return '<div class="narrow"><div class="lhead"><a class="crumb" href="#course">Курс / '+esc(m.t)+'</a><h1>'+esc(q.t)+'</h1><div class="lmeta"><span class="chip">Тема '+q.id+'</span><span class="chip">'+esc(SPECS[q.spec])+'</span><span class="chip">'+diffTxt(q.d)+'</span><span class="chip c'+s.st+'">'+STN[s.st]+'</span>'+(r&&r.due<=today()?'<span class="chip c1">пора ответить заново</span>':'')+'</div><div class="stepper">'+stp.map(x=>'<div class="'+(x[1]?'ok':'')+'"><b>'+x[0]+'</b>'+esc(x[2])+'</div>').join('')+'</div></div>'+
   '<div class="ltabs" id="lt">'+[['sum','Конспект'],['answer','Ответ'],['test','Тест'],['cards','Карточки']].map(([k,l])=>'<button data-lt="'+k+'" class="'+(LT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
 const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const paras=t=>t.split(/\n\n+/).filter(Boolean).map(p=>'<p>'+fmt(p)+'</p>').join('');
+function lessonHtml(id,c){let ci=-1;const blocks=c.lesson,nck=blocks.filter(b=>b.type==='check').length,done=blocks.filter(b=>b.type==='check').filter((b,i)=>S.flags['ck'+id+'_'+i]).length;
+  const tag=(cls,label,body)=>'<div class="lz '+cls+'"><span class="tag">'+label+'</span>'+body+'</div>';
+  return '<div class="rprog"><span>Вопросы на понимание: '+done+' из '+nck+'</span><div class="pb"><i style="width:'+(nck?done/nck*100:0)+'%"></i></div></div>'+blocks.map(b=>{
+    if(b.type==='intro')return tag('intro','Зачем это нужно',paras(b.t));
+    if(b.type==='analogy')return tag('analogy','Аналогия',paras(b.t));
+    if(b.type==='example')return tag('example','Пример с завода',paras(b.t));
+    if(b.type==='mnemo')return tag('mnemo','Как запомнить',paras(b.t));
+    if(b.type==='svg'){const svg=b.ref==='main'?c.svg:b.svg,cap=b.ref==='main'?c.cap:b.cap;return svg?'<figure class="fig2">'+svg+(cap?'<figcaption>'+esc(cap)+'</figcaption>':'')+'</figure>':''}
+    if(b.type==='check'){ci++;const ok=S.flags['ck'+id+'_'+ci];return '<div class="lz check'+(ok?' done':'')+'"><span class="tag">'+(ok?'Разобрано':'Проверь себя')+'</span><p><b>'+esc(b.q)+'</b></p><p class="note" style="margin:0">Сначала ответь мысленно или вслух.</p><details'+(ok?' open':'')+'><summary data-ck="'+ci+'">Показать ответ</summary><p>'+fmt(b.a)+'</p></details></div>'}
+    if(b.type==='answer')return '<div class="lz model"><span class="tag">Образец ответа на экзамене</span><p>Так выглядит ответ на 13–15 баллов. Сначала попробуй написать свой во вкладке «Ответ», потом сравни.</p><details><summary>Показать образец</summary><div class="paper">'+paras(b.t)+'</div></details></div>';
+    return (b.h?'<h3 class="lh">'+esc(b.h)+'</h3>':'')+(b.t?paras(b.t):'')+(b.list.length?'<ul class="ll">'+b.list.map(l=>'<li>'+fmt(l)+'</li>').join('')+'</ul>':'')}).join('')}
 function sumHtml(c,q){const id=q.id;let main;
-  if(c.steps.length){const done=c.steps.filter((x,i)=>S.flags['ck'+id+'_'+i]).length;
+  if(c.lesson.length){main=(c.tldr.length?'<div class="tldr"><h3>Коротко</h3><ul>'+c.tldr.map(x=>'<li>'+fmt(x)+'</li>').join('')+'</ul></div>':'')+lessonHtml(id,c)}
+  else if(c.steps.length){const done=c.steps.filter((x,i)=>S.flags['ck'+id+'_'+i]).length;
     main=(c.tldr.length?'<div class="tldr"><h3>Коротко</h3><ul>'+c.tldr.map(x=>'<li>'+fmt(x)+'</li>').join('')+'</ul></div>':'')+
     (c.svg?'<figure class="fig2">'+c.svg+(c.cap?'<figcaption>'+esc(c.cap)+'</figcaption>':'')+'</figure>':'')+
     '<div class="rprog"><span>Разобрано шагов: '+done+' из '+c.steps.length+'</span><div class="pb"><i style="width:'+(done/c.steps.length*100)+'%"></i></div></div>'+
     c.steps.map((x,i)=>{const ok=S.flags['ck'+id+'_'+i];return '<section class="step2'+(ok?' done':'')+'"><div class="stn">Шаг '+(i+1)+' из '+c.steps.length+(ok?' · разобран':'')+'</div><h3>'+esc(x.h)+'</h3><p>'+fmt(x.t)+'</p>'+(x.list.length?'<ul>'+x.list.map(l=>'<li>'+fmt(l)+'</li>').join('')+'</ul>':'')+(x.check?'<div class="ckq"><b>Проверь себя:</b> '+esc(x.check[0])+'<details'+(ok?' open':'')+'><summary data-ck="'+i+'">Показать ответ</summary><p>'+esc(x.check[1])+'</p></details></div>':'')+'</section>'}).join('')}
   else main=c.summary.split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('');
   return '<div class="read"><details class="callout alt" style="margin-top:0"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Формулировка из программы</summary><p style="margin:10px 0 0;font-size:16px">'+esc(q.full)+'</p></details>'+main+
-  '<div class="callout"><h3>План письменного ответа</h3><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></div><div class="two"><div class="callout alt"><h3>Схема для экзамена</h3><p>'+esc(c.scheme)+'</p></div><div class="callout alt"><h3>Пример из нефтехимии</h3><p>'+esc(c.example)+'</p></div></div>'+
-  ((c.pros.length||c.cons.length)?'<div class="two">'+(c.pros.length?'<div class="callout alt"><h3>Достоинства</h3><ul>'+c.pros.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+(c.cons.length?'<div class="callout alt"><h3>Недостатки</h3><ul>'+c.cons.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+'</div>':'')+
+  '<div class="callout"><h3>План письменного ответа</h3><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></div>'+(c.lesson.length?'':'<div class="two"><div class="callout alt"><h3>Схема для экзамена</h3><p>'+esc(c.scheme)+'</p></div><div class="callout alt"><h3>Пример из нефтехимии</h3><p>'+esc(c.example)+'</p></div></div>')+
+  ((!c.lesson.length&&(c.pros.length||c.cons.length))?'<div class="two">'+(c.pros.length?'<div class="callout alt"><h3>Достоинства</h3><ul>'+c.pros.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+(c.cons.length?'<div class="callout alt"><h3>Недостатки</h3><ul>'+c.cons.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+'</div>':'')+
   '<div class="callout next"><b>Дальше — главное:</b> закрой конспект и напиши ответ по памяти, как на экзамене. Так знания закрепляются в разы сильнее, чем от перечитывания.<div class="row" style="margin-top:12px"><button class="btn" data-lt="answer">'+I(ICO.pen,'width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2')+'Написать ответ</button><button class="btn ghost" data-lt="cards">Карточки</button><button class="btn ghost" data-lt="test">Тест</button></div></div></div>'}
 function answerHtml(q){const id=q.id,c=content(id),s=qs(id),gs=gradesFor(id),pend=pending().includes(id),dr=draftGet(id);
   const fb=gs.length?'<div class="card" style="margin-top:16px"><h2>Проверки Claude</h2>'+gs.map((g,k)=>'<div class="grade'+(k?' old':'')+'"><div class="row"><span class="gsc '+(g.score>=12?'ok':g.score>=9?'mid':'bad')+'">'+esc(g.score)+'/15</span><span><b>'+esc(g.verdict||'')+'</b><br><span class="note">'+esc((g.date||'').slice(0,10))+(g.n?' · <a href="https://github.com/'+REPO+'/issues/'+(+g.n)+'" target="_blank" rel="noopener">разбор на GitHub</a>':'')+'</span></span></div>'+(g.good&&g.good.length?'<h3>Хорошо</h3><ul>'+g.good.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.missing&&g.missing.length?'<h3>Не хватило</h3><ul>'+g.missing.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.wrong&&g.wrong.length?'<h3>Ошибки</h3><ul>'+g.wrong.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.follow&&g.follow.length?'<h3>Дополнительные вопросы комиссии</h3><ol>'+g.follow.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'+(k===0?'<button class="btn soft" id="aFollow">Ответить на допвопросы</button>':''):'')+'</div>').join('')+'</div>':'';

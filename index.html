@@ -14,7 +14,7 @@
    COLOUR light paper / deep night ground, white cards, vivid blue accent, module tiles in their own hues; amber/blue/green statuses
    TYPE Onest for everything (made for Cyrillic), weights 500–800
    LAYOUT top bar + centred 1200px; home = main column (hero, modules) + aside (countdown, today, plan); phone = one column + bottom tabs */
-:root{color-scheme:light dark;--bg:light-dark(#f3f4f8,#0b0d12);--card:light-dark(#ffffff,#141821);--ink:light-dark(#10131c,#eceef4);--mut:light-dark(#687086,#8f97ab);--line:light-dark(#e6e8ef,#222837);--acc:light-dark(#4353ff,#7d89ff);--accs:light-dark(#eef0ff,#1a2036);--ok:#12b76a;--oks:light-dark(#e7f8ef,#0f2a1f);--warn:#f79009;--warns:light-dark(#fff4e5,#2e2010);--bad:light-dark(#e5372b,#ff7a70);--bads:light-dark(#fdecea,#341716);--onacc:light-dark(#fff,#0b0d12);--sh:light-dark(0 1px 2px rgba(16,19,40,.05),0 1px 2px rgba(0,0,0,.4))}
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f8,#181c26);--card:light-dark(#ffffff,#222836);--ink:light-dark(#10131c,#f1f3f8);--mut:light-dark(#687086,#a9b1c4);--line:light-dark(#e6e8ef,#343c50);--acc:light-dark(#4353ff,#8a96ff);--accs:light-dark(#eef0ff,#2a3253);--ok:#12b76a;--oks:light-dark(#e7f8ef,#173a2b);--warn:#f79009;--warns:light-dark(#fff4e5,#3d2d15);--bad:light-dark(#e5372b,#ff8a80);--bads:light-dark(#fdecea,#432222);--onacc:light-dark(#fff,#0b0d12);--sh:light-dark(0 1px 2px rgba(16,19,40,.05),0 1px 2px rgba(0,0,0,.4))}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -258,13 +258,52 @@ select{width:auto;min-height:48px}
 .ach span.on svg{fill:#ffb02e;stroke:#e08a00}
 @media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.rec{grid-template-columns:40px minmax(0,1fr)}.rec .btn{grid-column:2;justify-self:start}.rec .ic{width:40px;height:40px}.mod.wide{grid-column:auto}}
+.thm{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none}
+.thm svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.thm:hover{border-color:var(--acc)}
+.tldr{background:var(--accs);border-radius:18px;padding:18px 22px;margin:20px 0}
+.tldr h3{margin:0 0 8px;font-size:16px;color:var(--acc);text-transform:none}
+.tldr ul{margin:0;padding-left:1.2em}.tldr li{margin:6px 0;font-size:17px;line-height:1.55}
+.fig2{margin:20px 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 14px 12px;overflow-x:auto}
+.fig2 svg{display:block;width:100%;height:auto;min-width:520px}
+.fig2 figcaption{color:var(--mut);font-size:14px;margin-top:10px;text-align:center}
+.dg text{fill:var(--ink);font-family:Onest,sans-serif}
+.dg .mut{fill:var(--mut)}
+.dg .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.dg .acc{fill:var(--accs);stroke:var(--acc);stroke-width:1.5}
+.dg .hi{fill:color-mix(in srgb,var(--acc) 22%,var(--card));stroke:var(--acc);stroke-width:2}
+.dg .ok{fill:var(--oks);stroke:var(--ok);stroke-width:1.5}
+.dg .warn{fill:var(--warns);stroke:var(--warn);stroke-width:1.5}
+.dg .bad{fill:var(--bads);stroke:var(--bad);stroke-width:1.5}
+.dg .ln{stroke:var(--mut);stroke-width:2;fill:none}
+.dg .sig{stroke:var(--acc);stroke-width:2;stroke-dasharray:6 5}
+.dg .pipe{stroke:var(--ink);stroke-width:4}
+.dg .water{fill:color-mix(in srgb,var(--acc) 28%,transparent)}
+.dg .lvl{stroke:var(--acc);stroke-width:2}
+.dg .valve{fill:var(--card);stroke:var(--ink);stroke-width:2}
+.dg .arw{stroke:var(--acc);stroke-width:3}.dg .arw2{stroke:var(--ok);stroke-width:3}
+.dg .mk{fill:var(--acc)}.dg .mk2{fill:var(--ok)}
+.rprog{display:flex;align-items:center;gap:14px;margin:22px 0 6px;font-size:14px;color:var(--mut);font-weight:600}
+.rprog .pb{flex:1;max-width:260px}
+.step2{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:14px 0}
+.step2.done{border-color:color-mix(in srgb,var(--ok) 50%,var(--line))}
+.step2 h3{margin:4px 0 10px;font-size:20px}
+.step2 p,.step2 li{font-size:17px;line-height:1.7}
+.step2 b{color:var(--ink);font-weight:700;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--acc) 22%,transparent) 62%)}
+.stn{font-size:13px;font-weight:700;color:var(--acc)}
+.step2.done .stn{color:var(--ok)}
+.ckq{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--bg);font-size:16px}
+.ckq b{background:none}
+.ckq summary{cursor:pointer;color:var(--acc);font-weight:600;margin-top:8px;min-height:30px}
+.ckq details p{margin:8px 0 0;font-size:16px}
+@media(max-width:640px){.thm{width:38px;height:38px}.step2{padding:16px}.step2 h3{font-size:18px}.tldr{padding:16px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="topin">
   <a class="logo" href="#home"><i><svg viewBox="0 0 24 24"><path d="M4 18h3l3-10 4 8 2-4h4"/></svg></i><span>Пульт подготовки</span></a>
   <nav class="tabsnav" id="nav"></nav>
-  <span class="days" id="days"></span>
+  <span class="days" id="days"></span><button class="thm" id="thm" type="button"></button>
 </div></header>
 <main class="page" id="view"></main>
 <nav class="bottom" id="bnav"></nav>
@@ -312,7 +351,7 @@ const hid=id=>'q-'+id.replace(/\./g,'-');
 const fromHid=h=>{const s=h.slice(2).replace(/-/g,'.');return QM[s]?s:null};
 
 const BUILTIN=window.CONTENT||{};
-const normC=c=>{if(!c)return null;const o={summary:String(c.summary||''),plan:(c.plan||[]).map(String),scheme:String(c.scheme||''),example:String(c.example||''),pros:(c.pros||[]).map(String),cons:(c.cons||[]).map(String),cards:(c.cards||[]).map(x=>Array.isArray(x)?[String(x[0]),String(x[1])]:[String(x.f||''),String(x.b||'')]).filter(x=>x[0]&&x[1]),test:(c.test||[]).map(x=>Array.isArray(x)?{q:String(x[0]),o:x[1].map(String),a:+x[2],e:String(x[3]||'')}:{q:String(x.q||''),o:(x.o||[]).map(String),a:+x.a,e:String(x.e||'')}).filter(t=>t.q&&t.o.length>=2&&Number.isInteger(t.a)&&t.a>=0&&t.a<t.o.length),follow:(c.follow||[]).map(String),keys:(c.keys||[]).filter(k=>Array.isArray(k)&&k.length===2).map(k=>[String(k[0]),String(k[1])])};return o.summary&&o.test.length>=5?o:null};
+const normC=c=>{if(!c)return null;const o={summary:String(c.summary||''),plan:(c.plan||[]).map(String),scheme:String(c.scheme||''),example:String(c.example||''),pros:(c.pros||[]).map(String),cons:(c.cons||[]).map(String),cards:(c.cards||[]).map(x=>Array.isArray(x)?[String(x[0]),String(x[1])]:[String(x.f||''),String(x.b||'')]).filter(x=>x[0]&&x[1]),test:(c.test||[]).map(x=>Array.isArray(x)?{q:String(x[0]),o:x[1].map(String),a:+x[2],e:String(x[3]||'')}:{q:String(x.q||''),o:(x.o||[]).map(String),a:+x.a,e:String(x.e||'')}).filter(t=>t.q&&t.o.length>=2&&Number.isInteger(t.a)&&t.a>=0&&t.a<t.o.length),follow:(c.follow||[]).map(String),keys:(c.keys||[]).filter(k=>Array.isArray(k)&&k.length===2).map(k=>[String(k[0]),String(k[1])]),tldr:(c.tldr||[]).map(String),cap:String(c.cap||''),svg:typeof c.svg==='string'?c.svg:'',steps:(c.steps||[]).map(x=>({h:String(x.h||''),t:String(x.t||''),list:(x.list||[]).map(String),check:Array.isArray(x.check)?[String(x.check[0]),String(x.check[1])]:null}))};return o.summary&&o.test.length>=5?o:null};
 for(const k in BUILTIN)BUILTIN[k]=normC(BUILTIN[k]);
 
 const EXTRA=[
@@ -378,6 +417,14 @@ const QUESTS=[['ans',1,'Написать ответ по памяти'],['cards'
 const ACH=[['first','Первый ответ',()=>(S.cnt.ans||0)>=1],['ten','10 ответов',()=>(S.cnt.ans||0)>=10],['s3','3 дня подряд',()=>(S.flags.best||0)>=3],['s7','Неделя подряд',()=>(S.flags.best||0)>=7],['s30','Месяц подряд',()=>(S.flags.best||0)>=30],['g12','Первая оценка 12+',()=>GR.some(g=>+g.score>=12)],['g15','Оценка 15/15',()=>GR.some(g=>+g.score>=15)],['c100','100 карточек',()=>(S.cnt.cards||0)>=100],['ex12','Билет на 12+',()=>S.ex.some(e=>+e.score>=12)],['m31','Раздел 3.1 готов',()=>Q.filter(q=>q.sec==='3.1').every(q=>qs(q.id).st>=3)],['all','Вся 2.3.3 готова',()=>Q.filter(q=>q.spec==='233').every(q=>qs(q.id).st>=3)]];
 function once(key,n,why){if(S.flags[key])return;S.flags[key]=1;addXP(n,why)}
 let toastT;function toast(t){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';el.setAttribute('role','status');document.body.appendChild(el)}el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),3200)}
+
+/* ---------- THEME ---------- */
+const TH=['auto','light','dark'],THN={auto:'Как в системе',light:'Светлая тема',dark:'Тёмная тема'};
+const THI={auto:'<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>',light:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',dark:'<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'};
+let theme='auto';try{theme=localStorage.getItem('asp-theme')||'auto'}catch(e){}
+function applyTheme(){if(theme==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=theme;const b=$('#thm');if(b){b.innerHTML=I(THI[theme]);b.title=THN[theme]+' — нажми, чтобы сменить';b.setAttribute('aria-label',b.title)}}
+$('#thm').onclick=()=>{theme=TH[(TH.indexOf(theme)+1)%3];try{localStorage.setItem('asp-theme',theme)}catch(e){}applyTheme();toast(THN[theme])};
+applyTheme();
 
 /* ---------- NAV ---------- */
 const NAV=[['home','Главная'],['course','Курс'],['review','Повторение'],['exam','Экзамен'],['extra','Баллы']];
@@ -506,10 +553,18 @@ function vLesson(id){const q=QM[id],s=qs(id),c=content(id),m=MODM[q.sec],r=S.red
   else body=answerHtml(q);
   return '<div class="narrow"><div class="lhead"><a class="crumb" href="#course">Курс / '+esc(m.t)+'</a><h1>'+esc(q.t)+'</h1><div class="lmeta"><span class="chip">Тема '+q.id+'</span><span class="chip">'+esc(SPECS[q.spec])+'</span><span class="chip">'+diffTxt(q.d)+'</span><span class="chip c'+s.st+'">'+STN[s.st]+'</span>'+(r&&r.due<=today()?'<span class="chip c1">пора ответить заново</span>':'')+'</div><div class="stepper">'+stp.map(x=>'<div class="'+(x[1]?'ok':'')+'"><b>'+x[0]+'</b>'+esc(x[2])+'</div>').join('')+'</div></div>'+
   '<div class="ltabs" id="lt">'+[['sum','Конспект'],['answer','Ответ'],['test','Тест'],['cards','Карточки']].map(([k,l])=>'<button data-lt="'+k+'" class="'+(LT===k?'on':'')+'">'+l+'</button>').join('')+'</div>'+body+'</div>'}
-function sumHtml(c,q){return '<div class="read"><details class="callout alt" style="margin-top:0"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Формулировка из программы</summary><p style="margin:10px 0 0;font-size:16px">'+esc(q.full)+'</p></details>'+c.summary.split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')+
-  '<div class="callout"><h3>План письменного ответа</h3><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></div><h3>Схема для экзамена</h3><p>'+esc(c.scheme)+'</p><h3>Пример из нефтехимии</h3><p>'+esc(c.example)+'</p>'+
+const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+function sumHtml(c,q){const id=q.id;let main;
+  if(c.steps.length){const done=c.steps.filter((x,i)=>S.flags['ck'+id+'_'+i]).length;
+    main=(c.tldr.length?'<div class="tldr"><h3>Коротко</h3><ul>'+c.tldr.map(x=>'<li>'+fmt(x)+'</li>').join('')+'</ul></div>':'')+
+    (c.svg?'<figure class="fig2">'+c.svg+(c.cap?'<figcaption>'+esc(c.cap)+'</figcaption>':'')+'</figure>':'')+
+    '<div class="rprog"><span>Разобрано шагов: '+done+' из '+c.steps.length+'</span><div class="pb"><i style="width:'+(done/c.steps.length*100)+'%"></i></div></div>'+
+    c.steps.map((x,i)=>{const ok=S.flags['ck'+id+'_'+i];return '<section class="step2'+(ok?' done':'')+'"><div class="stn">Шаг '+(i+1)+' из '+c.steps.length+(ok?' · разобран':'')+'</div><h3>'+esc(x.h)+'</h3><p>'+fmt(x.t)+'</p>'+(x.list.length?'<ul>'+x.list.map(l=>'<li>'+fmt(l)+'</li>').join('')+'</ul>':'')+(x.check?'<div class="ckq"><b>Проверь себя:</b> '+esc(x.check[0])+'<details'+(ok?' open':'')+'><summary data-ck="'+i+'">Показать ответ</summary><p>'+esc(x.check[1])+'</p></details></div>':'')+'</section>'}).join('')}
+  else main=c.summary.split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('');
+  return '<div class="read"><details class="callout alt" style="margin-top:0"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Формулировка из программы</summary><p style="margin:10px 0 0;font-size:16px">'+esc(q.full)+'</p></details>'+main+
+  '<div class="callout"><h3>План письменного ответа</h3><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></div><div class="two"><div class="callout alt"><h3>Схема для экзамена</h3><p>'+esc(c.scheme)+'</p></div><div class="callout alt"><h3>Пример из нефтехимии</h3><p>'+esc(c.example)+'</p></div></div>'+
   ((c.pros.length||c.cons.length)?'<div class="two">'+(c.pros.length?'<div class="callout alt"><h3>Достоинства</h3><ul>'+c.pros.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+(c.cons.length?'<div class="callout alt"><h3>Недостатки</h3><ul>'+c.cons.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+'</div>':'')+
-  '<div class="callout next"><b>Дальше — главное:</b> закрой конспект и напиши ответ по памяти, как на экзамене. Так знания закрепляются в разы сильнее, чем от перечитывания.<div class="row" style="margin-top:12px"><button class="btn" data-lt="answer">'+I(ICO.pen,'width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2')+'Написать ответ</button><button class="btn ghost" data-lt="test">Разминка: тест</button></div></div></div>'}
+  '<div class="callout next"><b>Дальше — главное:</b> закрой конспект и напиши ответ по памяти, как на экзамене. Так знания закрепляются в разы сильнее, чем от перечитывания.<div class="row" style="margin-top:12px"><button class="btn" data-lt="answer">'+I(ICO.pen,'width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2')+'Написать ответ</button><button class="btn ghost" data-lt="cards">Карточки</button><button class="btn ghost" data-lt="test">Тест</button></div></div></div>'}
 function answerHtml(q){const id=q.id,c=content(id),s=qs(id),gs=gradesFor(id),pend=pending().includes(id),dr=draftGet(id);
   const fb=gs.length?'<div class="card" style="margin-top:16px"><h2>Проверки Claude</h2>'+gs.map((g,k)=>'<div class="grade'+(k?' old':'')+'"><div class="row"><span class="gsc '+(g.score>=12?'ok':g.score>=9?'mid':'bad')+'">'+esc(g.score)+'/15</span><span><b>'+esc(g.verdict||'')+'</b><br><span class="note">'+esc((g.date||'').slice(0,10))+(g.n?' · <a href="https://github.com/'+REPO+'/issues/'+(+g.n)+'" target="_blank" rel="noopener">разбор на GitHub</a>':'')+'</span></span></div>'+(g.good&&g.good.length?'<h3>Хорошо</h3><ul>'+g.good.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.missing&&g.missing.length?'<h3>Не хватило</h3><ul>'+g.missing.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.wrong&&g.wrong.length?'<h3>Ошибки</h3><ul>'+g.wrong.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.follow&&g.follow.length?'<h3>Дополнительные вопросы комиссии</h3><ol>'+g.follow.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'+(k===0?'<button class="btn soft" id="aFollow">Ответить на допвопросы</button>':''):'')+'</div>').join('')+'</div>':'';
   return '<div class="read"><div class="card"><div class="row" style="justify-content:space-between"><h2>Ответ как на экзамене</h2><button class="btn ghost" id="aTimer" style="min-height:40px;padding:8px 14px">'+I(ICO.wait,'width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2')+'<span id="aClock">20 минут</span></button></div>'+
@@ -567,6 +622,7 @@ function bind(r,id){
   const cf=$('#cf');if(cf)cf.onclick=e=>{const b=e.target.closest('button');if(b){courseF=b.dataset.f;render()}};
   const rt=$('#rt');if(rt)rt.onclick=e=>{const b=e.target.closest('button');if(b){RT=b.dataset.rt;Z=null;CQ=null;if(RT==='mix')mixZ=null;render()}};
   if(id){const q=QM[id];
+    document.querySelectorAll('[data-ck]').forEach(sm=>sm.addEventListener('click',()=>{const k='ck'+id+'_'+sm.dataset.ck;if(!S.flags[k]){S.flags[k]=1;addXP(2,'шаг разобран');setTimeout(()=>{const y=scrollY;render();scrollTo(0,y)},350)}}));
     if(LT==='test')bindQuiz(()=>{Z=null;render()});
     if(LT==='cards')bindCards();
     if(LT==='answer'){const t=$('#aAns'),wc=()=>{const n=(t.value.match(/[А-Яа-яЁёA-Za-z0-9-]+/g)||[]).length;$('#aWords').textContent=n+' '+plural(n,'слово','слова','слов')};wc();

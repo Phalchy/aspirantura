@@ -408,6 +408,8 @@ input[type=checkbox]:checked{background:var(--ok) url("data:image/svg+xml,%3Csvg
 .qrbox{margin-top:16px;padding:16px;border-radius:16px;background:var(--bg);text-align:center}.qrbox h3{margin:0 0 6px;font-size:16px}.qr{width:220px;max-width:100%;margin:12px auto;background:#fff;border-radius:12px;padding:6px}.qr svg{display:block;width:100%;height:auto}
 .lnkbtn{background:none;border:0;color:var(--mut);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;padding:4px}
 .syncbar{display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--accs);border:1px solid color-mix(in srgb,var(--acc) 35%,transparent);border-radius:18px;padding:14px 18px;margin-bottom:18px}.syncbar b{display:block}.syncbar span{font-size:14px;color:var(--mut)}@media(max-width:640px){.syncbar{flex-direction:column;align-items:stretch}}
+.nextt{display:block;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:var(--acc);text-decoration:none;font-size:15px}.nextt b{color:var(--ink)}
+.rbar{position:fixed;left:0;right:0;top:0;height:3px;background:var(--acc);transform-origin:0 50%;transform:scaleX(0);z-index:60;transition:transform .1s linear;pointer-events:none}
 </style>
 </head>
 <body>
@@ -732,7 +734,7 @@ function sumHtml(c,q){const id=q.id;let main;
   return '<div class="read"><details class="callout alt" style="margin-top:0"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Формулировка из программы</summary><p style="margin:10px 0 0;font-size:16px">'+esc(q.full)+'</p></details>'+main+
   '<div class="callout"><h3>План письменного ответа</h3><ol>'+c.plan.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol></div>'+(c.lesson.length?'':'<div class="two"><div class="callout alt"><h3>Схема для экзамена</h3><p>'+esc(c.scheme)+'</p></div><div class="callout alt"><h3>Пример из нефтехимии</h3><p>'+esc(c.example)+'</p></div></div>')+
   ((!c.lesson.length&&(c.pros.length||c.cons.length))?'<div class="two">'+(c.pros.length?'<div class="callout alt"><h3>Достоинства</h3><ul>'+c.pros.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+(c.cons.length?'<div class="callout alt"><h3>Недостатки</h3><ul>'+c.cons.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div>':'')+'</div>':'')+
-  '<div class="callout next"><b>Дальше — главное:</b> закрой конспект и напиши ответ по памяти, как на экзамене. Так знания закрепляются в разы сильнее, чем от перечитывания.<div class="row" style="margin-top:12px"><button class="btn" data-lt="answer">'+I(ICO.pen,'width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2')+'Написать ответ</button><button class="btn ghost" data-lt="cards">Карточки</button><button class="btn ghost" data-lt="test">Тест</button></div></div></div>'}
+  '<div class="callout next"><b>Дальше — главное:</b> закрой конспект и напиши ответ по памяти, как на экзамене. Так знания закрепляются в разы сильнее, чем от перечитывания.<div class="row" style="margin-top:12px"><button class="btn" data-lt="answer">'+I(ICO.pen,'width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2')+'Написать ответ</button><button class="btn ghost" data-lt="cards">Карточки</button><button class="btn ghost" data-lt="test">Тест</button></div>'+(()=>{const sp=Q.filter(x=>x.spec===q.spec),i=sp.findIndex(x=>x.id===id),n=sp[i+1];return n?'<a class="nextt" href="#'+hid(n.id)+'">Следующая тема: <b>'+n.id+' '+esc(n.t)+'</b> →</a>':''})()+'</div></div>'}
 function answerHtml(q){const id=q.id,c=content(id),s=qs(id),gs=gradesFor(id),pend=pending().includes(id),dr=draftGet(id);
   const fb=gs.length?'<div class="card" style="margin-top:16px"><h2>Проверки Claude</h2>'+gs.map((g,k)=>'<div class="grade'+(k?' old':'')+'"><div class="row"><span class="gsc '+(g.score>=12?'ok':g.score>=9?'mid':'bad')+'">'+esc(g.score)+'/15</span><span><b>'+esc(g.verdict||'')+'</b><br><span class="note">'+esc((g.date||'').slice(0,10))+(g.n?' · <a href="https://github.com/'+REPO+'/issues/'+(+g.n)+'" target="_blank" rel="noopener">разбор на GitHub</a>':'')+'</span></span></div>'+(g.good&&g.good.length?'<h3>Хорошо</h3><ul>'+g.good.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.missing&&g.missing.length?'<h3>Не хватило</h3><ul>'+g.missing.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.wrong&&g.wrong.length?'<h3>Ошибки</h3><ul>'+g.wrong.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+(g.follow&&g.follow.length?'<h3>Дополнительные вопросы комиссии</h3><ol>'+g.follow.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'+(k===0?'<button class="btn soft" id="aFollow">Ответить на допвопросы</button>':''):'')+'</div>').join('')+'</div>':'';
   return '<div class="read"><div class="card"><div class="row" style="justify-content:space-between"><h2>Ответ как на экзамене</h2><button class="btn ghost" id="aTimer" style="min-height:40px;padding:8px 14px">'+I(ICO.wait,'width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2')+'<span id="aClock">20 минут</span></button></div>'+
@@ -778,7 +780,7 @@ function render(){const r=route();let id=r.startsWith('q-')?fromHid(r):null;
   document.querySelectorAll('#nav a,#bnav a').forEach(a=>a.classList.toggle('on',a.dataset.k===sec));
   hdr();
   const v=$('#view');
-  if(id){if(LT==='sum'&&content(id)){setSt(id,1);once('r'+id,10,'конспект прочитан')}v.innerHTML=vLesson(id)}
+  if(id){v.innerHTML=vLesson(id);if(LT==='sum'&&content(id)&&qs(id).st<1){const end=v.querySelector('.callout.next');if(end&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();if(qs(id).st<1){setSt(id,1);once('r'+id,10,'конспект дочитан до конца');const y=scrollY;render();window.scrollTo({top:y})}}},{threshold:.6});io.observe(end)}}}
   else if(r==='course')v.innerHTML=vCourse();
   else if(r==='review')v.innerHTML=vReview();
   else if(r==='exam')v.innerHTML=vExam();
@@ -835,6 +837,10 @@ function cloudModal(){let m=$('#modal');if(!m){m=document.createElement('div');m
   const go=$('#gOff');if(go)go.onclick=()=>{GTOK='';GID='';try{localStorage.removeItem('asp-gh');localStorage.removeItem('asp-gist')}catch(e){}setCloud('off');cloudModal()};
 }
 $('#cloud').onclick=cloudModal;
+document.addEventListener('keydown',e=>{const ae=document.activeElement;if(ae&&/^(TEXTAREA|INPUT|SELECT)$/.test(ae.tagName))return;if(e.ctrlKey||e.metaKey||e.altKey)return;const f=$('#cFlip'),y=$('#cYes'),n=$('#cNo');
+  if(e.key===' '&&f&&f.offsetParent){e.preventDefault();f.click()}else if((e.key==='ArrowRight'||e.key==='2')&&y&&y.offsetParent){e.preventDefault();y.click()}else if((e.key==='ArrowLeft'||e.key==='1')&&n&&n.offsetParent){e.preventDefault();n.click()}});
+const rbar=document.createElement('div');rbar.className='rbar';document.body.appendChild(rbar);
+const rupd=()=>{const on=/^#q-/.test(location.hash);const h=document.documentElement.scrollHeight-innerHeight;rbar.style.transform='scaleX('+(on&&h>0?Math.min(1,scrollY/h):0)+')'};addEventListener('scroll',rupd,{passive:true});addEventListener('hashchange',()=>setTimeout(rupd,50));
 render();loadGrades();if(GTOK)cloudPull().then(()=>{if(LINKED)toast(cloudSt==='ok'?'Устройство подключено — прогресс общий':'Не получилось подключить, попробуй ещё раз')});
 }
 </script>
